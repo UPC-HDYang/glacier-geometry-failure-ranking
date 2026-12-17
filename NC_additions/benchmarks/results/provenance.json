@@ -1,0 +1,29 @@
+{
+  "completed_utc": "2026-11-03T03:14:48.135370+00:00",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:28:27) [Clang 14.0.6 ]",
+  "platform": "macOS-10.16-x86_64-i386-64bit",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "script_sha256": "9e61aa234a1a791e4cf4fb1f14d8b708b8daf901d44f0d19b6820b60356641fc",
+  "plan_sha256": "5a4ca935ded50aabeb3e748f8ff6527867b42c63f2981368babd8057ca96dc6c",
+  "input_manifest": {
+    "geometry_evaluation.csv.gz": {
+      "source_path": "<workspace>/outputs/glacier_masoud_revision_2026-11-02/Supplementary_Software/figure_sources/statistics/data/geometry_evaluation.csv.gz",
+      "sha256": "35e916c14e74c89531e6b16956def75c8d7f645dcba0be8ab5b8c549e9b53b39",
+      "bytes": 4370534
+    },
+    "frozen_evaluation.csv.gz": {
+      "source_path": "<workspace>/outputs/glacier_masoud_revision_2026-11-02/Supplementary_Software/figure_sources/statistics/data/frozen_evaluation.csv.gz",
+      "sha256": "346d4465923d3d50527bf9001e53c1b80454870f6a07c7a22f6b15899040a4d8",
+      "bytes": 7339540
+    }
+  },
+  "validation": [
+    "132195 unique glaciers and 28 event glaciers",
+    "39 allocated regions including 25 with no reported events",
+    "14 event-containing regions resampled as clusters",
+    "identical ceil(f*N_r) allocations for every method",
+    "original B2 top10 18/28 and top1 7/28 reproduced",
+    "original B2 top10 selects 13203 glaciers"
+  ]
+}

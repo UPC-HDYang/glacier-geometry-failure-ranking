@@ -1,0 +1,37 @@
+Figure environment of 18 November 2026 (figure_sources/final_figures)
+Python 3.12.16; exact package versions in requirements-figures-2026-11-18.txt.
+build_figures.py was run twice; all 33 outputs (PDF, SVG, PNG, source data) were byte-identical.
+==========================================================================
+
+Validation environment observed on 2 November 2026
+Python 3.12.7 (Anaconda)
+NumPy 1.26.4
+pandas 2.2.2
+SciPy 1.13.1
+scikit-learn 1.5.1
+joblib 1.4.2
+openpyxl 3.1.5
+netCDF4 1.7.4
+tifffile 2023.4.12
+pyproj 3.8.0
+
+These are observed packaging-validation versions, not a claim that every
+original analysis run used exactly this environment. requirements.txt lists
+compatibility ranges. GeoTIFF/network extraction and the full permutation
+pipeline were not rerun during packaging. The figure-source package may
+record a separate plotting environment.
+
+Separate offline figure-regeneration environment observed during final packaging:
+Python 3.12.7
+NumPy 2.5.4
+pandas 3.0.6
+Matplotlib 3.11.2
+tifffile 2026.10.15
+pyproj 3.8.0
+Pillow 13.0.0
+All nine PNG renderings were pixel-identical to their archived reference images.
+All nine PDFs had one page; generated PNG dimensions were checked. Spatial
+provenance, descriptive summaries and geometry-event ranks matched the bundled
+references exactly. All 83 input hashes were unchanged after regeneration.
+See figure_validation.json for details. Figure rendering required no model
+inputs beyond the bundled figure sources and made no network requests.

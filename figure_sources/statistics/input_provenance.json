@@ -1,0 +1,42 @@
+{
+  "WP7/prospective/pred_frozen_v2.csv": {
+    "sha256": "450e67f5aa2db871f0fde396a285ce9e99df67d110b21f1e7d8ce03d0c8fdaa8",
+    "bytes": 26121616
+  },
+  "WP6/units.csv": {
+    "sha256": "58e630fd1be262d92e75659fabf3ce0e8f094908ddffc2ef7548a5dc823dd5fb",
+    "bytes": 26187095
+  },
+  "WP7/results_v2/main.json": {
+    "sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8",
+    "bytes": 3126
+  },
+  "WP7/results_v2/supp_v24.json": {
+    "sha256": "e39c85a97137b4ff67685cc1439d1b13d60e85767b61c94986c13fd6bfb9679c",
+    "bytes": 6165
+  },
+  "WP7/results_v2/spatial.json": {
+    "sha256": "18f7647998ce6c95feaf109d055a6ebe5c835f5a0f7148a5cd7ef422ea7f839e",
+    "bytes": 3191
+  },
+  "WP7/results_v2/noib.json": {
+    "sha256": "186ee4f847682d9320076919dc84a3168991f8c5a01c52215ab9a43a1a197fa8",
+    "bytes": 1561
+  },
+  "WP7/results_v2/groups.json": {
+    "sha256": "199e77d9c4361bfaefd8c4474ffdef2976a0b7f98d63d13bb0b1e8d43ccf02f3",
+    "bytes": 3575
+  },
+  "WP7/results_v2/bootstrap.json": {
+    "sha256": "e349a61e30e16dfd32fa0aff88a16427ed0784db7b504285b10de85c4dcf10ce",
+    "bytes": 4920
+  },
+  "WP7/results_v2/loo.json": {
+    "sha256": "215deae89521f1aab5583ebdbb94109c621540d8184e62873a0b48a66f3b9945",
+    "bytes": 3790
+  },
+  "WP7/results_v2/test_events_v2.csv": {
+    "sha256": "10925b31da6882e55f4566dbc8d70ee1104d37e594f2d8d92efc02e4d8d056d5",
+    "bytes": 4275
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "recorded_utc": "2026-11-03T03:18:15.348643+00:00",
+  "issue": "Adding two separately rounded float percentiles split some mathematically identical composite scores, contrary to the pre-specified ascending RGI ID tie rule.",
+  "discovery": "Independent reviewer used exact integer lower-rank sums with NumPy searchsorted and lexsort, after initial results had been computed.",
+  "pre_fix_script_sha256": "a49ab506fcdbcdc0c316f60a0c6344a076dae08f9491d2ee170a8aab295499c1",
+  "corrected_script_sha256": "9e61aa234a1a791e4cf4fb1f14d8b708b8daf901d44f0d19b6820b60356641fc",
+  "pre_fix_snapshot_note": "Exact pre-fix script reconstructed by reversing the isolated arithmetic patch from the final script; stored as non-executable text for audit.",
+  "old_arithmetic": ".5 * (lower_area_count / N_r + lower_relief_count / N_r)",
+  "new_arithmetic": "(integer_lower_area_count + integer_lower_relief_count) / (2 * N_r)",
+  "reason": "Implement the same equal-weight rule already specified in plan.txt while keeping mathematical equalities exact. No rule, predictor, weight, budget, outcome, seed, cluster or interval definition was changed.",
+  "scores_with_floating_representation_changed": 31462,
+  "ranks_changed": 6902,
+  "budget_effects": [
+    {
+      "budget_percent": 1,
+      "captured_before": 6,
+      "captured_after": 6,
+      "selection_symmetric_difference": 0,
+      "event_selection_differences": 0
+    },
+    {
+      "budget_percent": 5,
+      "captured_before": 17,
+      "captured_after": 17,
+      "selection_symmetric_difference": 0,
+      "event_selection_differences": 0
+    },
+    {
+      "budget_percent": 10,
+      "captured_before": 19,
+      "captured_after": 19,
+      "selection_symmetric_difference": 4,
+      "event_selection_differences": 0
+    },
+    {
+      "budget_percent": 20,
+      "captured_before": 21,
+      "captured_after": 21,
+      "selection_symmetric_difference": 2,
+      "event_selection_differences": 0
+    }
+  ],
+  "event_capture_and_all_conditional_bootstrap_intervals_changed": false,
+  "independent_postfix_check": "All 132195 composite scores/ranks/strict-lower percentiles agree exactly with independent integer-count implementation; every method/budget capture and paired event count agrees.",
+  "existing_manuscript_or_original_figures_modified": false
+}

@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-11-03T03:09:37.716118+00:00",
+  "status": "post hoc analysis, decisions recorded before fitting",
+  "models": [
+    "B1",
+    "B2",
+    "FULL"
+  ],
+  "outer_folds": "All RGI second-order regions in the original study unit table, irrespective of events",
+  "training": "2000\u20132015; remove every training row from the held-out region; preserve original first-event risk sets",
+  "prediction": "2016\u20132025 risk-set glaciers in held-out region only; p10 transformation identical to source",
+  "preprocessing": "training rows only, rebuilt in every inner fold; held-out missing covariates use training-global medians",
+  "penalty": "original CS=10**arange(-3,2.5,0.5); GroupKFold(5) reconstructed after outer removal; original sum Bernoulli log likelihood; ties choose smallest C",
+  "region_effect": "held-out penalized region coefficient is zero; assert exact zero",
+  "zero_event_windows": "original fit_cv rule; skip ineligible inner folds, report count; W3 with zero events is a failed outer fold with no replacement",
+  "primary": "Exact within-region top 10%: ceil(0.10*N_region), descending p10 then ascending rgi_id tie break",
+  "secondary": "Exact within-region top 1%, 5%, 20%; strict-less-than percentile >= 0.90 compatibility",
+  "comparisons": "Within-region event capture and normalized conditional log-score G; no pooled probability calibration interpretation",
+  "bootstrap": "20000 resamples of event-containing regions with replacement, paired fixed predictions, seed 20261103; percentile 95% CI; descriptive, no retraining",
+  "reporting": "All 39 regions if data confirms 39; coverage and failures explicit; conditional event-region uncertainty is not complete geography uncertainty",
+  "limitation": "Same historical catalogue reused after model development; NOT independent external or prospective validation",
+  "source_root": "<workspace>/outputs/glacier_masoud_revision_2026-11-02/Supplementary_Software",
+  "data_root": "<home>/glacier",
+  "script_sha256": "3406c579b86a2a044f3992d4905de81c50b838155ac774d92e59297d40e56147"
+}

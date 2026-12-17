@@ -1,0 +1,28 @@
+POST HOC SIMPLE-RANK BENCHMARK PLAN - 3 NOVEMBER 2026
+Recorded UTC: 2026-11-03T03:08:17.092466+00:00
+Plan written after schema inspection but before any new ranking outcome computation.
+No new independent data; all existing frozen models and outcome labels are reused.
+Input risk set: expected 132195 glaciers, 28 reported first-event glaciers, 39 second-order evaluation regions (14 event-containing).
+Primary operating budget: top 10% within every second-order region. Secondary: 1%, 5%, 20%.
+Methods: descending raw area; descending raw relief; fixed equal-weight mean of within-region strict-lower area and relief percentiles; frozen p10_B0, p10_B1, p10_B2, p10_FULL.
+The percentile of each area or relief value is the proportion of region members strictly smaller. This tie-aware definition is chosen before outcome analysis. Composite = 0.5*percentile_area + 0.5*percentile_relief, without training or tuning. Area and relief are ranked largest first. Probability models are ranked by their existing p10 values, highest first.
+All methods select exactly ceil(f*N_r) glaciers in each region, with ascending rgi_id resolving equal scores deterministically. Include no-event regions in allocated glacier counts. B0 may have extensive exact ties; its rank under this deterministic tie-break is a reference, not an intrinsic ordering of identical probabilities.
+Primary descriptive comparisons: capture count among all 28 event glaciers; paired event capture difference B2 minus area, relief, fixed composite, and B1. B1 includes population + region + area and is not an area-only ranking.
+Uncertainty: paired region-cluster bootstrap, 20000 replicates, numpy default_rng seed 20261103; resample the 14 event-containing second-order regions with replacement, carrying all events in each sampled region. Denominator is the sum of regional event counts in each resample. Identical region draws used for all methods and budgets. Report percentile 2.5 and 97.5 bounds. These descriptive conditional intervals condition on frozen rankings and the observed event-containing regions. They exclude model-fitting uncertainty, outcome-reporting uncertainty and independent validation. No iid significance tests, no P values, no claims of superiority from overlap or exclusion.
+Compatibility: separately tabulate original stored pct_METHOD >= 1-f for probability models and newly computed strict-lower score percentiles for ranking rules. Stored original percentiles are not assumed tie-aware. Audit their discrepancy from recomputed strict-lower p10 percentiles, especially B0. Check manuscript original B2 top10 capture = 18/28 and top1 = 7/28. Equal-budget primary results may differ from threshold counts.
+No G scores are calculated for arbitrary ranking rules. No refitting, no new causal claims.
+Outputs: portable script and copied compressed inputs; summary CSV/JSON; event-level, region-level, allocation, compatibility and tie audits; bootstrap paired intervals; provenance; Fig7 (two panels: capture by budget and primary paired differences) in vector PDF/SVG and 1200 dpi PNG; standalone caption and plain-math methods. Existing manuscript prose and all original figures stay untouched.
+
+INPUT MANIFEST
+{
+  "geometry_evaluation.csv.gz": {
+    "source_path": "<workspace>/outputs/glacier_masoud_revision_2026-11-02/Supplementary_Software/figure_sources/statistics/data/geometry_evaluation.csv.gz",
+    "sha256": "35e916c14e74c89531e6b16956def75c8d7f645dcba0be8ab5b8c549e9b53b39",
+    "bytes": 4370534
+  },
+  "frozen_evaluation.csv.gz": {
+    "source_path": "<workspace>/outputs/glacier_masoud_revision_2026-11-02/Supplementary_Software/figure_sources/statistics/data/frozen_evaluation.csv.gz",
+    "sha256": "346d4465923d3d50527bf9001e53c1b80454870f6a07c7a22f6b15899040a4d8",
+    "bytes": 7339540
+  }
+}

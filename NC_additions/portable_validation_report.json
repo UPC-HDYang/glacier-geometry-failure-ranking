@@ -1,0 +1,238 @@
+{
+  "started_utc": "2026-11-03T03:25:12.910359+00:00",
+  "scratch_directory": "/var/folders/wt/0jb3241s5g38lpm7g_vrst340000gn/T/glacier-nc-portable-0040akoj",
+  "package": "<workspace>/outputs/glacier_NC_revision_2026-11-03/Supplementary_Software/NC_additions",
+  "model_refitting_performed": false,
+  "scope": "Recompute benchmark rankings, evaluate saved regional predictions, regenerate Fig7/Fig8 in isolated copies.",
+  "tables": {
+    "benchmarks/results/all_glacier_rankings.csv.gz": {
+      "rows": 132195,
+      "columns": 28,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "benchmarks/results/capture_summary.csv": {
+      "rows": 28,
+      "columns": 12,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "benchmarks/results/event_level_results.csv": {
+      "rows": 784,
+      "columns": 8,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "benchmarks/results/paired_capture_differences.csv": {
+      "rows": 16,
+      "columns": 14,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "benchmarks/results/percentile_compatibility.csv": {
+      "rows": 44,
+      "columns": 6,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "benchmarks/results/region_level_results.csv": {
+      "rows": 1092,
+      "columns": 10,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "benchmarks/results/region_population.csv": {
+      "rows": 39,
+      "columns": 3,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "benchmarks/results/tie_and_percentile_audit.csv": {
+      "rows": 273,
+      "columns": 7,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "regional_validation/capture_summary.csv": {
+      "rows": 24,
+      "columns": 9,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "regional_validation/regional_summary.csv": {
+      "rows": 39,
+      "columns": 42,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "regional_validation/paired_capture_differences.csv": {
+      "rows": 12,
+      "columns": 5,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "regional_validation/test_event_predictions.csv": {
+      "rows": 28,
+      "columns": 30,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    },
+    "regional_validation/rankings_fixed.csv.gz": {
+      "rows": 132195,
+      "columns": 26,
+      "max_absolute_numeric_difference": 0.0,
+      "file_bytes_identical": true,
+      "passed": true
+    }
+  },
+  "bootstrap_arrays": {
+    "benchmarks/results/conditional_cluster_bootstrap.npz": {
+      "arrays": [
+        "budgets_percent",
+        "capture_fractions",
+        "draws",
+        "event_denominators",
+        "event_regions",
+        "methods"
+      ],
+      "passed": true
+    },
+    "regional_validation/conditional_cluster_bootstrap.npz": {
+      "arrays": [
+        "B1_frozen_captured_0.01",
+        "B1_frozen_captured_0.05",
+        "B1_frozen_captured_0.1",
+        "B1_frozen_captured_0.2",
+        "B1_heldout_captured_0.01",
+        "B1_heldout_captured_0.05",
+        "B1_heldout_captured_0.1",
+        "B1_heldout_captured_0.2",
+        "B2_frozen_captured_0.01",
+        "B2_frozen_captured_0.05",
+        "B2_frozen_captured_0.1",
+        "B2_frozen_captured_0.2",
+        "B2_heldout_captured_0.01",
+        "B2_heldout_captured_0.05",
+        "B2_heldout_captured_0.1",
+        "B2_heldout_captured_0.2",
+        "FULL_frozen_captured_0.01",
+        "FULL_frozen_captured_0.05",
+        "FULL_frozen_captured_0.1",
+        "FULL_frozen_captured_0.2",
+        "FULL_heldout_captured_0.01",
+        "FULL_heldout_captured_0.05",
+        "FULL_heldout_captured_0.1",
+        "FULL_heldout_captured_0.2",
+        "G_frozen_B2_vs_B1",
+        "G_frozen_FULL_vs_B2",
+        "G_heldout_B2_vs_B1",
+        "G_heldout_B2_vs_frozen_B2",
+        "G_heldout_FULL_vs_B2",
+        "draw_indices",
+        "region_order"
+      ],
+      "passed": true
+    }
+  },
+  "figures": {
+    "Fig7": {
+      "dimensions": [
+        8736,
+        5580
+      ],
+      "pixels_different": 0,
+      "expected_png_sha256": "66b34a2b6096d22c6257f0a8856d64b76a0f85bd0be820eb5414ca55b8850c8b",
+      "regenerated_png_sha256": "66b34a2b6096d22c6257f0a8856d64b76a0f85bd0be820eb5414ca55b8850c8b",
+      "pdf_and_svg_generated": true
+    },
+    "Fig8": {
+      "dimensions": [
+        8640,
+        6480
+      ],
+      "pixels_different": 0,
+      "expected_png_sha256": "d1f03256563eb49ddc887cb80a56b9c8c7101514e605d3188b2c057141fe47c8",
+      "regenerated_png_sha256": "d1f03256563eb49ddc887cb80a56b9c8c7101514e605d3188b2c057141fe47c8",
+      "pdf_and_svg_generated": true
+    }
+  },
+  "frozen_input_sha256": "346d4465923d3d50527bf9001e53c1b80454870f6a07c7a22f6b15899040a4d8",
+  "tolerance": {
+    "rtol": 1e-12,
+    "atol": 1e-14
+  },
+  "summary_json_content_matches": true,
+  "aggregate_json_numerical_content_matches": true,
+  "aggregate_json_ignored_metadata_fields": [
+    "created_utc",
+    "inputs_sha256"
+  ],
+  "fixed_predictions": {
+    "rows": 132195,
+    "folds": 39,
+    "combined_sha256": "131d42df76b14d28ed8be214e5ef87c4f88a9b6800dd3082e390d85a448009a7",
+    "all_saved_prediction_hashes_unchanged": true
+  },
+  "completed_utc": "2026-11-03T03:26:01.950336+00:00",
+  "passed": true,
+  "commands": [
+    {
+      "command": [
+        "<home>/glacier/venv_wp2/bin/python",
+        "/var/folders/wt/0jb3241s5g38lpm7g_vrst340000gn/T/glacier-nc-portable-0040akoj/Supplementary_Software/NC_additions/benchmarks/benchmark_rankings.py"
+      ],
+      "log": "/var/folders/wt/0jb3241s5g38lpm7g_vrst340000gn/T/glacier-nc-portable-0040akoj/benchmark.log",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python3",
+        "/var/folders/wt/0jb3241s5g38lpm7g_vrst340000gn/T/glacier-nc-portable-0040akoj/Supplementary_Software/NC_additions/regional_validation/evaluate_regional_validation.py"
+      ],
+      "log": "/var/folders/wt/0jb3241s5g38lpm7g_vrst340000gn/T/glacier-nc-portable-0040akoj/regional_evaluation.log",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python3",
+        "/var/folders/wt/0jb3241s5g38lpm7g_vrst340000gn/T/glacier-nc-portable-0040akoj/Supplementary_Software/NC_additions/regional_validation/plot_regional_validation.py"
+      ],
+      "log": "/var/folders/wt/0jb3241s5g38lpm7g_vrst340000gn/T/glacier-nc-portable-0040akoj/regional_figure.log",
+      "status": "passed"
+    }
+  ],
+  "environments": {
+    "benchmark": {
+      "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:28:27) [Clang 14.0.6 ]",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "matplotlib": "3.11.2"
+    },
+    "regional_evaluation": {
+      "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:28:27) [Clang 14.0.6 ]",
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "matplotlib": "3.9.2"
+    },
+    "regional_figure": {
+      "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:28:27) [Clang 14.0.6 ]",
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "matplotlib": "3.9.2"
+    }
+  },
+  "historical_executed_scripts_unchanged": true,
+  "validation_script_sha256": "6b354660e06d06dbea478d78a8f7da7c65c345c204d3cae6eb71352c0eb17eac"
+}

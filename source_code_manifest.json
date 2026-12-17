@@ -1,0 +1,282 @@
+[
+  {
+    "file": "WP7/catalog_correction_v2.py",
+    "original_file": "WP7/catalog_correction_v2.py",
+    "original_sha256": "545e83985adb25cad32347340567d463629bf67733cbb427c4346fdeb500f6ae",
+    "portable_sha256": "200bc1b0d77b39e99563285f89265b6c6215287dc830db4048f2669310a6008c",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP7/cov_v2.py",
+    "original_file": "WP7/cov_v2.py",
+    "original_sha256": "5eeac9d0e9e627213d40f6bc3570705b372c9bf9a33c2b84610f95a5f70b853a",
+    "portable_sha256": "daf9dceb8945ed261c92f0a03b4566fdc8f304cd12328b46ec21ecf00424a683",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP7/model_v2.py",
+    "original_file": "WP7/model_v2.py",
+    "original_sha256": "871052c3f9f6707f2dd1ab7ffbd3f671013f9e07ef5186b1abe5114909ce685f",
+    "portable_sha256": "64eae29dc6c139ffb346a50867c1e69a650ce3c7f2cdda3483222bb9fd6871a5",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP7/run_v2.py",
+    "original_file": "WP7/run_v2.py",
+    "original_sha256": "e169866284944a4d8d92c0e6c274a3b105bcb54978e99668252bbca0e7454201",
+    "portable_sha256": "c2c34cbeb81c917bb10d1a4a74a040715586f2f5de77ae2ecbbca4f2f2bfafb2",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP7/run_v2_supp.py",
+    "original_file": "WP7/run_v2_supp.py",
+    "original_sha256": "edea1c3b2646a2b7a0921a9e3f453210d4e33d0dbf322e5a41141c4a0b72de86",
+    "portable_sha256": "8f4fae08e80fc3240f24c09db7dc2b63ff3909f72061eab228a3f6c6560be653",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP7/freeze_predictions_v2.py",
+    "original_file": "WP7/freeze_predictions_v2.py",
+    "original_sha256": "128447445f59bb47c9c1ebbbc73c7c06c4dd839e839ad19f5453c5dceeb7a9da",
+    "portable_sha256": "40926c7acdb8087773c3ae3008936bf186467363ac32103f0980e78248e2fec4",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP7/map_events_2026.py",
+    "original_file": "WP7/map_events_2026.py",
+    "original_sha256": "3ebc6741b9e65f52f2c1bc79aa8095e9ddd7ca69855199dd81cbfc8788740127",
+    "portable_sha256": "2e9f1e57fc501227c1cfb7a1246447c391dfc87c6f27ae9ec68af649f72132f5",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP7/noid_prior_2026.py",
+    "original_file": "WP7/noid_prior_2026.py",
+    "original_sha256": "87307df87c97572d4f3331f1eba8f94aaba78c272502f70237ffccd174d24db8",
+    "portable_sha256": "7708e2b98bf102a604c1dc82795e2205b6766410abd70cc99e23d7aa4985770a",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP7/eval_2026.py",
+    "original_file": "WP7/eval_2026.py",
+    "original_sha256": "1f87999f6eefcc1cb431893bab3475dd4c9ddd430807050d51832743fc0855fb",
+    "portable_sha256": "10868ee7a5935d34657a6f50ad79c619e50de5eb3ba08dd23b9906fb0424cded",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP6/prep_units.py",
+    "original_file": "WP6/prep_units.py",
+    "original_sha256": "8e58449ef069176395d2d8674a809a7ff21ccbcbe5574e779106d991e3e5b61b",
+    "portable_sha256": "28812eea8066908af278ee9f199a694d0ffcb850b614bb375f3e42da148414eb",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP6/cov_climate_pop.py",
+    "original_file": "WP6/cov_climate_pop.py",
+    "original_sha256": "6060edd6fa41874131434244c7adb6deec433d494e1d6b3b135edaf0e0dee6da",
+    "portable_sha256": "ab89ad26f58ddd99b04c426b90c0ae3d413d4300408365ca89c898bf0ae48a72",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP6/cov_chelsa.py",
+    "original_file": "WP6/cov_chelsa.py",
+    "original_sha256": "c952d766c69c996380a99e034281048aafefd9d165170240d35433ce3e560ff5",
+    "portable_sha256": "bf7d5dd7f01561561af7079dc52ff9ea9799e76d4e23c4dda7d9ad3ef95b7c7c",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP6/cov_history.py",
+    "original_file": "WP6/cov_history.py",
+    "original_sha256": "2c24a6e0e778fd1e2f2176f60cfa28d3238f4dff6e3dae16b576ccfe229a873b",
+    "portable_sha256": "04e3ca34fd092b553ece7d46f551fa6ad6c69022dd522331a58e7e56083e4c04",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP6/fetch_iceboost.py",
+    "original_file": "WP6/fetch_iceboost.py",
+    "original_sha256": "cc62db1c63d56cada6a3e5c67727f58c52b007909c62ed68dabde13d2760c68c",
+    "portable_sha256": "0b6a97ceb5a5110f054e7e061c00133494c4a78b7fae49119a330de19b5d81cd",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP6/fetch_iceboost_scale.py",
+    "original_file": "WP6/fetch_iceboost_scale.py",
+    "original_sha256": "5e55e8e99b99271032ef3057adfa1f74dd6c7fcd58bb875abffbcffa09e6a99b",
+    "portable_sha256": "706df57488052bcc0ad013ac6228f6b9dc3c22ff61b45df1f918f9a1df15965d",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP6/model_wp6.py",
+    "original_file": "WP6/model_wp6.py",
+    "original_sha256": "f284cd759f5e887d359f4ab54e6d33cfa9a0e07fd13d1a262c0f7f0c2a07b410",
+    "portable_sha256": "74bddccc9d6fa4b22f26245d41422a8a8c29d9eb475e3180a99468fd1ba0eb59",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP6/wp6_perm.py",
+    "original_file": "WP6/wp6_perm.py",
+    "original_sha256": "40ce7fba96d0efc4c9659183acf6972a76bb344e5cc83f6d8a60d10025de1550",
+    "portable_sha256": "94d98407c334b8cf2656f56d9f3d4138a07a5daeed9a8bbced345161507d45c1",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP6/wp6_run.py",
+    "original_file": "WP6/wp6_run.py",
+    "original_sha256": "e7d45462383481991dbfcf63e1bc4a3103f6a6d168d19e7230fbb8e6d47e2d51",
+    "portable_sha256": "839dcd8fa97e18967ed62c402ea4131467c0ad15e2188a29eeb2057bd8fa8335",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP6/wp6_v11.py",
+    "original_file": "WP6/wp6_v11.py",
+    "original_sha256": "a5b609b68e6770f29b63ed6309c03a91a9c299e173b39461cafd8b577db22777",
+    "portable_sha256": "0ed3394eeaebe52f4e99370a80255b460ca09f565354c1f2bf443c7c27954256",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP4/compute_h1_cold.py",
+    "original_file": "WP4/compute_h1_cold.py",
+    "original_sha256": "52f2d4aa8e45ebb7412ef73c280e4db298cb3d072112bbe716c25c440a7c4b1c",
+    "portable_sha256": "e2b50aa0706c93651629f887b42d67557021e89962b0944b75e883a2d7e95375",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "WP4/stats_core.py",
+    "original_file": "WP4/stats_core.py",
+    "original_sha256": "5fc2197b86025f50ae58f088e90a9e86ddffa94414ca5f891c333673f5dd6503",
+    "portable_sha256": "d7d7e20d0fdeed9bd5ba5e9670d507cb99b4394235050325b74d8d56a9eb24d5",
+    "adaptation": "Injected configurable data/code paths and rewrote research-path literals/import searches; numerical algorithms unchanged."
+  },
+  {
+    "file": "records/preregistration_WP7_v2.0.txt",
+    "original_file": "WP7/preregistration_WP7_v2.0.md",
+    "original_sha256": "788a588751b0f8192aa06a3f45b5f788b7f2f02247f6693cf1d277ed88c5bb09",
+    "portable_sha256": "788a588751b0f8192aa06a3f45b5f788b7f2f02247f6693cf1d277ed88c5bb09",
+    "adaptation": "Unchanged bytes; Markdown filename changed to .txt only."
+  },
+  {
+    "file": "records/freeze_WP7_v2.0.txt",
+    "original_file": "WP7/freeze_WP7_v2.0.txt",
+    "original_sha256": "18314e97138b9551ccd797b30da772fba79b2446b1a81456a727197f72b29f06",
+    "portable_sha256": "18314e97138b9551ccd797b30da772fba79b2446b1a81456a727197f72b29f06",
+    "adaptation": "Unchanged historical record."
+  },
+  {
+    "file": "records/freeze_predictions.txt",
+    "original_file": "WP7/prospective/freeze_predictions.txt",
+    "original_sha256": "421acbf922b5280f56902711898cc59624541d5740e02f93350332136c779bfd",
+    "portable_sha256": "421acbf922b5280f56902711898cc59624541d5740e02f93350332136c779bfd",
+    "adaptation": "Unchanged historical record."
+  },
+  {
+    "file": "records/freeze_events_2026.txt",
+    "original_file": "WP7/prospective/freeze_events_2026.txt",
+    "original_sha256": "94ea018c12fabd720e8382ee876e5f1ba493ca6a7def3d7cdd57dc09ae70d42b",
+    "portable_sha256": "94ea018c12fabd720e8382ee876e5f1ba493ca6a7def3d7cdd57dc09ae70d42b",
+    "adaptation": "Unchanged historical record."
+  },
+  {
+    "file": "records/qa_mapping_2016_2025.txt",
+    "original_file": "WP7/prospective/qa_mapping_2016_2025.txt",
+    "original_sha256": "a96c729e8a5d729562cfcfe7c429fdbd85afae9aef7a651d8b5158760131aea4",
+    "portable_sha256": "a96c729e8a5d729562cfcfe7c429fdbd85afae9aef7a651d8b5158760131aea4",
+    "adaptation": "Unchanged historical record."
+  },
+  {
+    "file": "records/preregistration_H1_v1.0.txt",
+    "original_file": "WP4/preregistration_H1_v1.0.md",
+    "original_sha256": "24a2f010c3d5354faf20e336a9cb8351871513fd2e87b5c463945a985dafd951",
+    "portable_sha256": "24a2f010c3d5354faf20e336a9cb8351871513fd2e87b5c463945a985dafd951",
+    "adaptation": "Unchanged bytes; Markdown filename changed to .txt only."
+  },
+  {
+    "file": "WP7/run_all_v2.sh",
+    "original_file": "work/masoud-revision-2026-11-02/code_release/WP7/run_all_v2.sh",
+    "original_sha256": "9f0e6dd8672af72863fb8c07205a6bf0a8fa2ac9e5b80d48501fee5d43194aff",
+    "portable_sha256": "9f0e6dd8672af72863fb8c07205a6bf0a8fa2ac9e5b80d48501fee5d43194aff",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "build_all_figures.py",
+    "original_file": null,
+    "original_sha256": null,
+    "portable_sha256": "9bbaa1ee32264b42a5522b2ce887a5711130bd21c85f7df9a0ade9cfd331e4e5",
+    "adaptation": "New package validation or offline figure orchestration; no scientific model fitting."
+  },
+  {
+    "file": "check_release.py",
+    "original_file": "work/masoud-revision-2026-11-02/code_release/check_release.py",
+    "original_sha256": "0e80bdcb3319acf38d89db4ce8faf63711e32a1a576c6f0fe5d573b211ed505e",
+    "portable_sha256": "e77a1cc1c94b268e1059a0ea7cb7285d643e36a2a7154f38338154a90f4de1ba",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "describe_2026_primary.py",
+    "original_file": "work/masoud-revision-2026-11-02/code_release/describe_2026_primary.py",
+    "original_sha256": "a19efaedcb921af72c099f28437fd0160816bf67ddeb616f3d2a808fe54c94a5",
+    "portable_sha256": "a19efaedcb921af72c099f28437fd0160816bf67ddeb616f3d2a808fe54c94a5",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "figure_sources/core/scripts/build_Fig1.py",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/scripts/build_Fig1.py",
+    "original_sha256": "2095af77ff19264089dd402e0d4001ab8e8e233da32c4170e1ba6f7bc91210b6",
+    "portable_sha256": "2095af77ff19264089dd402e0d4001ab8e8e233da32c4170e1ba6f7bc91210b6",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "figure_sources/core/scripts/build_Fig4.py",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/scripts/build_Fig4.py",
+    "original_sha256": "428b1d1cac571c6979557c5bcf618321251ce226451995e1501df923506f8208",
+    "portable_sha256": "bcf1ff59244bee27e43e8b5787cb59354b45c4477e74c3c819b8594b515d5f28",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "figure_sources/core/scripts/redraw_common.py",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/scripts/redraw_common.py",
+    "original_sha256": "faf9e4e8556250ba8f964105c4d3bce2ff1759cf3173907954cb8faf2268a185",
+    "portable_sha256": "89730b7e59b9c44e504307d5c00ee6036182f39648d47fec4b62dbc47f233be9",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "figure_sources/retained/scripts/build_ed_v2.py",
+    "original_file": "work/submission-revision/figures/scripts/build_ed_v2.py",
+    "original_sha256": "37bd9d84216d89ed786193044067cd1b189142afe0e36e878793aa58b63d6ee9",
+    "portable_sha256": "37bd9d84216d89ed786193044067cd1b189142afe0e36e878793aa58b63d6ee9",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "figure_sources/retained/scripts/figure_common.py",
+    "original_file": "work/submission-revision/figures/scripts/figure_common.py",
+    "original_sha256": "bebb7a3db650b4050717fd448300adb76d1ea18ee01484acb6f0a76e2b147c3e",
+    "portable_sha256": "df70012822a97ae1f4bb5a0c28ef90ae2916fb42c3f63b38bef08c813bff35e3",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "figure_sources/retained/scripts/v2_common.py",
+    "original_file": "work/submission-revision/figures/scripts/v2_common.py",
+    "original_sha256": "16f0fd50ed1995dfb4f00fe44c7b76650bfb6613aec64bfa3c0652295f003a20",
+    "portable_sha256": "9d791ff1eb2fe541a66a5d5f8da114cbb4b2b7fbd3f7dbd22da5d8049170d96d",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "figure_sources/statistics/scripts/build_revision_figures.py",
+    "original_file": "work/masoud-revision-2026-11-02/figures/scripts/build_revision_figures.py",
+    "original_sha256": "48df368b8afd7c8b1d1dc06591032f78c58b306ed8e9bc238c1d2916c3f421b0",
+    "portable_sha256": "f4e529aef1371647dad12856968c21432402dd5e535a97d38e507c11c074ede3",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "figure_sources/statistics/scripts/prepare_figure_data.py",
+    "original_file": "work/masoud-revision-2026-11-02/figures/scripts/prepare_figure_data.py",
+    "original_sha256": "bd47812a56c88ebf4bc78ae49386267557115081b4d8c56410af040fa81f2eb9",
+    "portable_sha256": "14ba081292733f62f84051a5012a5e0d690eb3e270dcabed754dfcbf6997e49f",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  },
+  {
+    "file": "prepare_workspace.py",
+    "original_file": "work/masoud-revision-2026-11-02/code_release/prepare_workspace.py",
+    "original_sha256": "55a2fb672ad47a9484cd851f0476a98b56d02d691c9e57971a862b36ddfeb817",
+    "portable_sha256": "55a2fb672ad47a9484cd851f0476a98b56d02d691c9e57971a862b36ddfeb817",
+    "adaptation": "Portable source/output paths and input/output safeguards; scientific calculations preserved."
+  }
+]

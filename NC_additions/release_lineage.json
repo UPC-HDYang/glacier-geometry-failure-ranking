@@ -1,0 +1,1435 @@
+{
+  "assembled_utc": "2026-11-03T03:27:41.712116+00:00",
+  "scope": "Only NC_additions was assembled; existing parent software files and manifests were not modified by this subtask.",
+  "source_work_directories_preserved": true,
+  "analysis_code_changed_during_release_packaging": false,
+  "regional_top_level_scripts": "Copied from original portable/; historical executed_scripts preserved byte-for-byte.",
+  "excluded": "Raw .log files; rendered PDF/PNG/SVG including previews; duplicated portable/ directories; bytecode. Source figure_provenance JSON retained.",
+  "validation": "Scratch reproduction of benchmark, evaluation and plots; no regional fitting.13tables have zero numeric differences; both PNGs byte/pixel-identical.",
+  "historical_executed_script_hashes": {
+    "benchmarks/executed_scripts/benchmark_rankings.py": "9e61aa234a1a791e4cf4fb1f14d8b708b8daf901d44f0d19b6820b60356641fc",
+    "regional_validation/executed_scripts/evaluate_regional_validation.py": "428ba24a17399e87c6f13f4582483ba09724c5a170b7c999fa4c8d5d26e58d09",
+    "regional_validation/executed_scripts/plot_regional_validation.py": "1c46f21bd2c9162674c8bdddb09f4a420d84fc54c7170a9520922c7b128340fe",
+    "regional_validation/executed_scripts/run_regional_validation.py": "3406c579b86a2a044f3992d4905de81c50b838155ac774d92e59297d40e56147"
+  },
+  "entries": [
+    {
+      "path": "README.txt",
+      "sha256": "e50a3e48356f3762f3240b6aed63a8f38c42956a1558536f70bc7ef25fc7b013",
+      "bytes": 7578,
+      "release_change": "New release assembly, reproduction instruction, checksum-lineage or isolated-validation artifact."
+    },
+    {
+      "path": "benchmarks/README.txt",
+      "sha256": "a100e63f2c4348e298b6eb5610af686afd01d70b9cb9f22b81c159438f0587b2",
+      "bytes": 4366,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/README.txt",
+      "source_sha256": "a100e63f2c4348e298b6eb5610af686afd01d70b9cb9f22b81c159438f0587b2",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/audit/README.txt",
+      "sha256": "ea16641fc8341faf7a6064c77a5ff8b816c8155e77342a026a8f64fafe1573e0",
+      "bytes": 1372,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/audit/README.txt",
+      "source_sha256": "ea16641fc8341faf7a6064c77a5ff8b816c8155e77342a026a8f64fafe1573e0",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/audit/before_composite_tie_fix.py.txt",
+      "sha256": "a49ab506fcdbcdc0c316f60a0c6344a076dae08f9491d2ee170a8aab295499c1",
+      "bytes": 18691,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/audit/before_composite_tie_fix.py.txt",
+      "source_sha256": "a49ab506fcdbcdc0c316f60a0c6344a076dae08f9491d2ee170a8aab295499c1",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/audit/composite_tie_fix_record.json",
+      "sha256": "96691bc7f7f25749a71290ebbb7a3b9bf10bd48e2e2ca9262a3256ff6505ce76",
+      "bytes": 2310,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/audit/composite_tie_fix_record.json",
+      "source_sha256": "96691bc7f7f25749a71290ebbb7a3b9bf10bd48e2e2ca9262a3256ff6505ce76",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/audit/composite_tie_fix_selection_changes.csv",
+      "sha256": "f61854ea74fd8ecf6ef0bc4dda832c43c405e8bff6137c8509f367f0be3d6481",
+      "bytes": 648,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/audit/composite_tie_fix_selection_changes.csv",
+      "source_sha256": "f61854ea74fd8ecf6ef0bc4dda832c43c405e8bff6137c8509f367f0be3d6481",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/audit/source_package_SHA256SUMS.txt",
+      "sha256": "fa0f1ae136ef706af6679d923b162a68843c1d3ebc1d43e57701747a6e8b29f6",
+      "bytes": 2953,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/SHA256SUMS.txt",
+      "source_sha256": "fa0f1ae136ef706af6679d923b162a68843c1d3ebc1d43e57701747a6e8b29f6",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/benchmark_rankings.py",
+      "sha256": "9e61aa234a1a791e4cf4fb1f14d8b708b8daf901d44f0d19b6820b60356641fc",
+      "bytes": 19075,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/benchmark_rankings.py",
+      "source_sha256": "9e61aa234a1a791e4cf4fb1f14d8b708b8daf901d44f0d19b6820b60356641fc",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/data/frozen_evaluation.csv.gz",
+      "sha256": "346d4465923d3d50527bf9001e53c1b80454870f6a07c7a22f6b15899040a4d8",
+      "bytes": 7339540,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/data/frozen_evaluation.csv.gz",
+      "source_sha256": "346d4465923d3d50527bf9001e53c1b80454870f6a07c7a22f6b15899040a4d8",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/data/geometry_evaluation.csv.gz",
+      "sha256": "35e916c14e74c89531e6b16956def75c8d7f645dcba0be8ab5b8c549e9b53b39",
+      "bytes": 4370534,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/data/geometry_evaluation.csv.gz",
+      "source_sha256": "35e916c14e74c89531e6b16956def75c8d7f645dcba0be8ab5b8c549e9b53b39",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/executed_scripts/benchmark_rankings.py",
+      "sha256": "9e61aa234a1a791e4cf4fb1f14d8b708b8daf901d44f0d19b6820b60356641fc",
+      "bytes": 19075,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/benchmark_rankings.py",
+      "source_sha256": "9e61aa234a1a791e4cf4fb1f14d8b708b8daf901d44f0d19b6820b60356641fc",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/fig7_caption.txt",
+      "sha256": "8dd863ffdf1981def8f56ea2bcf582a6c8a4cf334c9a4d78d43d09546fdd66b5",
+      "bytes": 2597,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/fig7_caption.txt",
+      "source_sha256": "8dd863ffdf1981def8f56ea2bcf582a6c8a4cf334c9a4d78d43d09546fdd66b5",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/figures/figure_provenance.json",
+      "sha256": "e16aa715ebaca25413d61b3c18ee966e0211ff48af6ad1f2a261c9ed965004a1",
+      "bytes": 525,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/figures/figure_provenance.json",
+      "source_sha256": "e16aa715ebaca25413d61b3c18ee966e0211ff48af6ad1f2a261c9ed965004a1",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/input_manifest.json",
+      "sha256": "17cb6ae8a8bbd02e58813deaf2040ece2c294f41eba87eecdb48efff10f78e3c",
+      "bytes": 673,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/input_manifest.json",
+      "source_sha256": "17cb6ae8a8bbd02e58813deaf2040ece2c294f41eba87eecdb48efff10f78e3c",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/new_methods.txt",
+      "sha256": "b897822366f9cb09e3c4fa5a44286927c055e32419d2023727138df05867e91a",
+      "bytes": 5741,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/new_methods.txt",
+      "source_sha256": "b897822366f9cb09e3c4fa5a44286927c055e32419d2023727138df05867e91a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/new_results.txt",
+      "sha256": "09589620526b5435fd34ec61a7a342d178efdeac657d3690c4421f29d69a607c",
+      "bytes": 1799,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/new_results.txt",
+      "source_sha256": "09589620526b5435fd34ec61a7a342d178efdeac657d3690c4421f29d69a607c",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/plan.txt",
+      "sha256": "5a4ca935ded50aabeb3e748f8ff6527867b42c63f2981368babd8057ca96dc6c",
+      "bytes": 3877,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/plan.txt",
+      "source_sha256": "5a4ca935ded50aabeb3e748f8ff6527867b42c63f2981368babd8057ca96dc6c",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/quality_checks.json",
+      "sha256": "a9230ad786c46341c47e899bbaf81098208d6e821520edc54e01c07f7b00151c",
+      "bytes": 990,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/quality_checks.json",
+      "source_sha256": "a9230ad786c46341c47e899bbaf81098208d6e821520edc54e01c07f7b00151c",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/requirements.txt",
+      "sha256": "02f8c238d3dbef0c9024cb498b2a79362901646abb947a71207d727c193b652f",
+      "bytes": 49,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/requirements.txt",
+      "source_sha256": "02f8c238d3dbef0c9024cb498b2a79362901646abb947a71207d727c193b652f",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/all_glacier_rankings.csv.gz",
+      "sha256": "f5466e2e4e48624d1e64d6f0e59de6f8e802a0fb9c72999ad749367898ebc317",
+      "bytes": 15695778,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/all_glacier_rankings.csv.gz",
+      "source_sha256": "f5466e2e4e48624d1e64d6f0e59de6f8e802a0fb9c72999ad749367898ebc317",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/capture_summary.csv",
+      "sha256": "e3702c41f7266b8a7bc4989fd751a86297f893abb2b4808ef01fa06d339bd796",
+      "bytes": 3265,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/capture_summary.csv",
+      "source_sha256": "e3702c41f7266b8a7bc4989fd751a86297f893abb2b4808ef01fa06d339bd796",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/conditional_cluster_bootstrap.npz",
+      "sha256": "f481b3cc1054ff5bc2e423f1741fa45de7024f85392cc7d1ea3b9e29c15d3a7f",
+      "bytes": 1062784,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/conditional_cluster_bootstrap.npz",
+      "source_sha256": "f481b3cc1054ff5bc2e423f1741fa45de7024f85392cc7d1ea3b9e29c15d3a7f",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/event_level_results.csv",
+      "sha256": "f53617a630d36d6df254dd677cd5156f985f512122ddfd986961a2a34c88be5b",
+      "bytes": 63164,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/event_level_results.csv",
+      "source_sha256": "f53617a630d36d6df254dd677cd5156f985f512122ddfd986961a2a34c88be5b",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/paired_capture_differences.csv",
+      "sha256": "cf368637abaf16ac5901c64594bc3fdc0c211fd1ddabfb17d95fef238f96133a",
+      "bytes": 1779,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/paired_capture_differences.csv",
+      "source_sha256": "cf368637abaf16ac5901c64594bc3fdc0c211fd1ddabfb17d95fef238f96133a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/percentile_compatibility.csv",
+      "sha256": "0ffaf769902d943f185cf2fa89d3c5ddfb0aa89ce1411d96762121f8e5d35de5",
+      "bytes": 1993,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/percentile_compatibility.csv",
+      "source_sha256": "0ffaf769902d943f185cf2fa89d3c5ddfb0aa89ce1411d96762121f8e5d35de5",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/provenance.json",
+      "sha256": "483a7e1fd9a98ae69109eddd63c02893065676a10170cebb0ea8289e484315fc",
+      "bytes": 1491,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/provenance.json",
+      "source_sha256": "483a7e1fd9a98ae69109eddd63c02893065676a10170cebb0ea8289e484315fc",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/region_level_results.csv",
+      "sha256": "2939ff123cde49a693bc9dccf7c62b6f6eaf23219101c79ef54d7c8ec0d63006",
+      "bytes": 52588,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/region_level_results.csv",
+      "source_sha256": "2939ff123cde49a693bc9dccf7c62b6f6eaf23219101c79ef54d7c8ec0d63006",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/region_population.csv",
+      "sha256": "5c166d404dfcfe2f3c11d34030b8bb3a3bcfeac731fa001c500f89d2249d68d5",
+      "bytes": 518,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/region_population.csv",
+      "source_sha256": "5c166d404dfcfe2f3c11d34030b8bb3a3bcfeac731fa001c500f89d2249d68d5",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/summary.json",
+      "sha256": "97d6b44443cdb7ae01b023d5d522ad9344682ae31cf1ab2b1da25c882d79d256",
+      "bytes": 32499,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/summary.json",
+      "source_sha256": "97d6b44443cdb7ae01b023d5d522ad9344682ae31cf1ab2b1da25c882d79d256",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "benchmarks/results/tie_and_percentile_audit.csv",
+      "sha256": "729c798cd6449c9a1b1a8c4098aa3981dd1369aa52c3515b6d4be187c361b99a",
+      "bytes": 10592,
+      "source": "<workspace>/work/nc-revision-2026-11-03/benchmarks/results/tie_and_percentile_audit.csv",
+      "source_sha256": "729c798cd6449c9a1b1a8c4098aa3981dd1369aa52c3515b6d4be187c361b99a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "copy_lineage.json",
+      "sha256": "f5539d80c64c42ca6d24eb588ecf8638f179df035809fac526f02ac2b5e1468d",
+      "bytes": 69390,
+      "release_change": "New release assembly, reproduction instruction, checksum-lineage or isolated-validation artifact."
+    },
+    {
+      "path": "portable_validation_report.json",
+      "sha256": "7b5fd44055e6fb9afada84656f04a523332b033f605f25c199ec0ee819744ac2",
+      "bytes": 7910,
+      "release_change": "New release assembly, reproduction instruction, checksum-lineage or isolated-validation artifact."
+    },
+    {
+      "path": "regional_validation/README.txt",
+      "sha256": "f7ab432f1c258d866ef0a8d7a1ced97c3a6009586bd3e6831acd963f066530c5",
+      "bytes": 3892,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/README.txt",
+      "source_sha256": "ed22cf6e2e292741c8e252ead2105f08b1ad4ef5a81da3c099318e370bfc195c",
+      "source_bytes_unchanged": false,
+      "release_change": "Describe installed top-level portable scripts and omitted rendered figure copies; source README retained in audit/."
+    },
+    {
+      "path": "regional_validation/aggregate.json",
+      "sha256": "4124d6eaf2cdafd834116f680bc9974a0dcc21eda2cef6b587a2b216476db529",
+      "bytes": 11770,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/aggregate.json",
+      "source_sha256": "4124d6eaf2cdafd834116f680bc9974a0dcc21eda2cef6b587a2b216476db529",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/analysis_plan.json",
+      "sha256": "efc45b26bb31f574448d7f1d339df249b797bad2ec9ef8e291e5bf97ae2f0459",
+      "bytes": 2130,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/analysis_plan.json",
+      "source_sha256": "efc45b26bb31f574448d7f1d339df249b797bad2ec9ef8e291e5bf97ae2f0459",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/analysis_plan.sha256",
+      "sha256": "4dd933baec1f9439873dce23ee28347a411c335e6d9af39ce3015d198dfcd32f",
+      "bytes": 85,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/analysis_plan.sha256",
+      "source_sha256": "4dd933baec1f9439873dce23ee28347a411c335e6d9af39ce3015d198dfcd32f",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/audit/source_README.txt",
+      "sha256": "ed22cf6e2e292741c8e252ead2105f08b1ad4ef5a81da3c099318e370bfc195c",
+      "bytes": 3812,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/README.txt",
+      "source_sha256": "ed22cf6e2e292741c8e252ead2105f08b1ad4ef5a81da3c099318e370bfc195c",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/caption.txt",
+      "sha256": "911fb536dce6e628e8633413951536536523f946fb04b5bee70cabe740d2f4a5",
+      "bytes": 1438,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/caption.txt",
+      "source_sha256": "911fb536dce6e628e8633413951536536523f946fb04b5bee70cabe740d2f4a5",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/capture_summary.csv",
+      "sha256": "499c68965a3206d335ff5a579aa6f850ea673d0302e95ec1b1833797d090db96",
+      "bytes": 2007,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/capture_summary.csv",
+      "source_sha256": "499c68965a3206d335ff5a579aa6f850ea673d0302e95ec1b1833797d090db96",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/conditional_cluster_bootstrap.npz",
+      "sha256": "1b7b6fa0f75164afc115051ffe7ff660f5fc2bdc803f4211a341be77e2aa60c9",
+      "bytes": 1787103,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/conditional_cluster_bootstrap.npz",
+      "source_sha256": "1b7b6fa0f75164afc115051ffe7ff660f5fc2bdc803f4211a341be77e2aa60c9",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/evaluate_regional_validation.py",
+      "sha256": "20e758ac69c5dbf951dd3fb6770ad8a0989f91c2dd97be5a225144843c5b0f5a",
+      "bytes": 6584,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/portable/evaluate_regional_validation.py",
+      "source_sha256": "20e758ac69c5dbf951dd3fb6770ad8a0989f91c2dd97be5a225144843c5b0f5a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/evaluation_labels.csv.gz",
+      "sha256": "e4016ec1528e2666879e2b7e5228a41e94bbd1ad31af6097e98d407030bae56f",
+      "bytes": 362335,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/evaluation_labels.csv.gz",
+      "source_sha256": "e4016ec1528e2666879e2b7e5228a41e94bbd1ad31af6097e98d407030bae56f",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/evaluation_labels_provenance.json",
+      "sha256": "161ea5619d4bedf6e4a4242861403f186896831abb8ef88dff5cbe8275c348ab",
+      "bytes": 502,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/evaluation_labels_provenance.json",
+      "source_sha256": "161ea5619d4bedf6e4a4242861403f186896831abb8ef88dff5cbe8275c348ab",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/executed_scripts/evaluate_regional_validation.py",
+      "sha256": "428ba24a17399e87c6f13f4582483ba09724c5a170b7c999fa4c8d5d26e58d09",
+      "bytes": 6654,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/executed_scripts/evaluate_regional_validation.py",
+      "source_sha256": "428ba24a17399e87c6f13f4582483ba09724c5a170b7c999fa4c8d5d26e58d09",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/executed_scripts/plot_regional_validation.py",
+      "sha256": "1c46f21bd2c9162674c8bdddb09f4a420d84fc54c7170a9520922c7b128340fe",
+      "bytes": 3188,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/executed_scripts/plot_regional_validation.py",
+      "source_sha256": "1c46f21bd2c9162674c8bdddb09f4a420d84fc54c7170a9520922c7b128340fe",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/executed_scripts/run_regional_validation.py",
+      "sha256": "3406c579b86a2a044f3992d4905de81c50b838155ac774d92e59297d40e56147",
+      "bytes": 9098,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/executed_scripts/run_regional_validation.py",
+      "source_sha256": "3406c579b86a2a044f3992d4905de81c50b838155ac774d92e59297d40e56147",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/fold_manifest.json",
+      "sha256": "21a5a1ef2ce0405bf3f6beafe03a8e7bca5a484baed5178b99bb59e6ed17ffcd",
+      "bytes": 345320,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/fold_manifest.json",
+      "source_sha256": "21a5a1ef2ce0405bf3f6beafe03a8e7bca5a484baed5178b99bb59e6ed17ffcd",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-01/complete.json",
+      "sha256": "7ab39c49bf2c01a79f4ab9e09ed8a0dab77f15d2e71d2b76950c700045eab61a",
+      "bytes": 8082,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-01/complete.json",
+      "source_sha256": "7ab39c49bf2c01a79f4ab9e09ed8a0dab77f15d2e71d2b76950c700045eab61a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-01/predictions.csv.gz",
+      "sha256": "95f35d042b8741e5dc120facae28a1bf74111ba461a8a2884f05323692e96398",
+      "bytes": 17065,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-01/predictions.csv.gz",
+      "source_sha256": "95f35d042b8741e5dc120facae28a1bf74111ba461a8a2884f05323692e96398",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-01/started.json",
+      "sha256": "d4a3eb8a5294303b65b4e894c516294084d98daf3b315835259506ba56ff1af5",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-01/started.json",
+      "source_sha256": "d4a3eb8a5294303b65b4e894c516294084d98daf3b315835259506ba56ff1af5",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-02/complete.json",
+      "sha256": "d81b563370f5fae4ff41912716e628b1f916815635d84b4ec2f3d0916f052577",
+      "bytes": 8066,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-02/complete.json",
+      "source_sha256": "d81b563370f5fae4ff41912716e628b1f916815635d84b4ec2f3d0916f052577",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-02/predictions.csv.gz",
+      "sha256": "04efd5ccbf4ae66ce3e5aad1f8da383cdb5f9d66dc221bd037486b101513b408",
+      "bytes": 155537,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-02/predictions.csv.gz",
+      "source_sha256": "04efd5ccbf4ae66ce3e5aad1f8da383cdb5f9d66dc221bd037486b101513b408",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-02/started.json",
+      "sha256": "c18409bc9353b311847887df9fe11a6230eb6a505e50834e6513d3dcfdc65e05",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-02/started.json",
+      "source_sha256": "c18409bc9353b311847887df9fe11a6230eb6a505e50834e6513d3dcfdc65e05",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-03/complete.json",
+      "sha256": "ec9d57dbe63661befba78711e5685a9c1227a875366f487033166e101d06afe2",
+      "bytes": 8078,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-03/complete.json",
+      "source_sha256": "ec9d57dbe63661befba78711e5685a9c1227a875366f487033166e101d06afe2",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-03/predictions.csv.gz",
+      "sha256": "e6ec07de47bd596ecf5330a4bc3b76b26d000fdc4e849ce6b31a971041cd6b41",
+      "bytes": 26576,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-03/predictions.csv.gz",
+      "source_sha256": "e6ec07de47bd596ecf5330a4bc3b76b26d000fdc4e849ce6b31a971041cd6b41",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-03/started.json",
+      "sha256": "8e4237fc093521cdcd7934024c307b1444b1db9fb9cdc5ef238201bf26942f36",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-03/started.json",
+      "source_sha256": "8e4237fc093521cdcd7934024c307b1444b1db9fb9cdc5ef238201bf26942f36",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-04/complete.json",
+      "sha256": "d4fb23b46e8c59fe80f79f620ccfe938fa78247a796d1e6a5d2ab0af20ace894",
+      "bytes": 8072,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-04/complete.json",
+      "source_sha256": "d4fb23b46e8c59fe80f79f620ccfe938fa78247a796d1e6a5d2ab0af20ace894",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-04/predictions.csv.gz",
+      "sha256": "488a2efedfc3a09a9e2866add40fec11dd0b839ffc29ec429bc0a4c6138484a6",
+      "bytes": 91946,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-04/predictions.csv.gz",
+      "source_sha256": "488a2efedfc3a09a9e2866add40fec11dd0b839ffc29ec429bc0a4c6138484a6",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-04/started.json",
+      "sha256": "96627df2107582f48054335f53995cdf1b8c27e1ebe963d942d0cdce8a2bf434",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-04/started.json",
+      "source_sha256": "96627df2107582f48054335f53995cdf1b8c27e1ebe963d942d0cdce8a2bf434",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-05/complete.json",
+      "sha256": "225387d8fa8cf852a50f48f178e43ae41721580fb074e865efa5bb1135887b7b",
+      "bytes": 8064,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-05/complete.json",
+      "source_sha256": "225387d8fa8cf852a50f48f178e43ae41721580fb074e865efa5bb1135887b7b",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-05/predictions.csv.gz",
+      "sha256": "8a073196a6c871770c0f066888b48f6747b8288a7fb74e29982bbb0b7cb12cd3",
+      "bytes": 128858,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-05/predictions.csv.gz",
+      "source_sha256": "8a073196a6c871770c0f066888b48f6747b8288a7fb74e29982bbb0b7cb12cd3",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-05/started.json",
+      "sha256": "133e954826c4e944158abe14f754e7793d5fde72b6af3b5fa6e1cf1102301013",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-05/started.json",
+      "source_sha256": "133e954826c4e944158abe14f754e7793d5fde72b6af3b5fa6e1cf1102301013",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-06/complete.json",
+      "sha256": "bd43a97582ec24acc64bd70dad18977c4507e852490c2f363d66033da9709843",
+      "bytes": 8057,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-06/complete.json",
+      "source_sha256": "bd43a97582ec24acc64bd70dad18977c4507e852490c2f363d66033da9709843",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-06/predictions.csv.gz",
+      "sha256": "ee5167eae6ce0e4546ca34b852958b47a08327358992860967a98d557b72efd8",
+      "bytes": 303600,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-06/predictions.csv.gz",
+      "source_sha256": "ee5167eae6ce0e4546ca34b852958b47a08327358992860967a98d557b72efd8",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/01-06/started.json",
+      "sha256": "460a5063abb30331aab0956829aecf13b13f085b09fe21cce9aaf4b3dc94ba38",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/01-06/started.json",
+      "source_sha256": "460a5063abb30331aab0956829aecf13b13f085b09fe21cce9aaf4b3dc94ba38",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-01/complete.json",
+      "sha256": "a6fec0d5b31b63d6740bddfde7739da92dd2a6553e6a2b0ed8fd611d5699a0da",
+      "bytes": 8078,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-01/complete.json",
+      "source_sha256": "a6fec0d5b31b63d6740bddfde7739da92dd2a6553e6a2b0ed8fd611d5699a0da",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-01/predictions.csv.gz",
+      "sha256": "0d7e446914612fc11cb7c0f2615542e361040b4a10dac5a55db5a4a846265d45",
+      "bytes": 33677,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-01/predictions.csv.gz",
+      "source_sha256": "0d7e446914612fc11cb7c0f2615542e361040b4a10dac5a55db5a4a846265d45",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-01/started.json",
+      "sha256": "ef21cbafe8d65b10da75080667a9352753eb978fcca7f0357863783692690175",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-01/started.json",
+      "source_sha256": "ef21cbafe8d65b10da75080667a9352753eb978fcca7f0357863783692690175",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-02/complete.json",
+      "sha256": "782d195f01db46d95e5965308e0b308acc8b0dbe7978eb9a48ef3781b406bf49",
+      "bytes": 8067,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-02/complete.json",
+      "source_sha256": "782d195f01db46d95e5965308e0b308acc8b0dbe7978eb9a48ef3781b406bf49",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-02/predictions.csv.gz",
+      "sha256": "ac3816c5d1d615e374014b389218de3acadfb12d09bd8291448e299a8834a248",
+      "bytes": 201521,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-02/predictions.csv.gz",
+      "source_sha256": "ac3816c5d1d615e374014b389218de3acadfb12d09bd8291448e299a8834a248",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-02/started.json",
+      "sha256": "765a651aa8a927f42d6db106ff14276f2bc4ab46130e77b774934a58f906d040",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-02/started.json",
+      "source_sha256": "765a651aa8a927f42d6db106ff14276f2bc4ab46130e77b774934a58f906d040",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-03/complete.json",
+      "sha256": "bbb5d59b4d2ac79e79f33a09d34d57e1b26839e94da21879115311e4cc8e47ac",
+      "bytes": 8082,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-03/complete.json",
+      "source_sha256": "bbb5d59b4d2ac79e79f33a09d34d57e1b26839e94da21879115311e4cc8e47ac",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-03/predictions.csv.gz",
+      "sha256": "a2c0be8d4c0843b9133d4107d6dfeb9e2d4f858a22710613e94b0cf355e9860f",
+      "bytes": 136803,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-03/predictions.csv.gz",
+      "source_sha256": "a2c0be8d4c0843b9133d4107d6dfeb9e2d4f858a22710613e94b0cf355e9860f",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-03/started.json",
+      "sha256": "92c8d3fe23e71ddf59256248622ae1fcce0f951de14a8f05e5536e332b7e29bd",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-03/started.json",
+      "source_sha256": "92c8d3fe23e71ddf59256248622ae1fcce0f951de14a8f05e5536e332b7e29bd",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-04/complete.json",
+      "sha256": "522689876186fdf26da9cbf6b9e46e8016ba57f00dcee71aa5ef67e503b53993",
+      "bytes": 8069,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-04/complete.json",
+      "source_sha256": "522689876186fdf26da9cbf6b9e46e8016ba57f00dcee71aa5ef67e503b53993",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-04/predictions.csv.gz",
+      "sha256": "0339605af45669b22ba4397d74988e62a13f0308102275c13f869a05283bd41c",
+      "bytes": 22478,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-04/predictions.csv.gz",
+      "source_sha256": "0339605af45669b22ba4397d74988e62a13f0308102275c13f869a05283bd41c",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-04/started.json",
+      "sha256": "14da93c2a3b39cde46742ccbe9445daa60e3ad730f31cafb1fb055c4d6a3b83e",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-04/started.json",
+      "source_sha256": "14da93c2a3b39cde46742ccbe9445daa60e3ad730f31cafb1fb055c4d6a3b83e",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-05/complete.json",
+      "sha256": "fa1a3ecec88c719c563fae08276be75f52246a1ab0484fe90679181df4b2d76a",
+      "bytes": 8072,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-05/complete.json",
+      "source_sha256": "fa1a3ecec88c719c563fae08276be75f52246a1ab0484fe90679181df4b2d76a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-05/predictions.csv.gz",
+      "sha256": "a3ac65adec5a203acd43e7c2a77d84b2c9a6dbbb97c857feab372de2cfbecb82",
+      "bytes": 9320,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-05/predictions.csv.gz",
+      "source_sha256": "a3ac65adec5a203acd43e7c2a77d84b2c9a6dbbb97c857feab372de2cfbecb82",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/02-05/started.json",
+      "sha256": "a95ac047c1e8b6354d671cfda6f5beadeea033c8db8b4a1a38008498002892f2",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/02-05/started.json",
+      "source_sha256": "a95ac047c1e8b6354d671cfda6f5beadeea033c8db8b4a1a38008498002892f2",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/08-01/complete.json",
+      "sha256": "cfe9bc220d92838b80a0511d2dea41021e12b807dc9c185c36eaaf58150368d3",
+      "bytes": 8074,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/08-01/complete.json",
+      "source_sha256": "cfe9bc220d92838b80a0511d2dea41021e12b807dc9c185c36eaaf58150368d3",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/08-01/predictions.csv.gz",
+      "sha256": "ccec6de016b47649793bd60b14698cdb33c4d4aed8221cbebdc7ee23ce10c2b6",
+      "bytes": 44552,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/08-01/predictions.csv.gz",
+      "source_sha256": "ccec6de016b47649793bd60b14698cdb33c4d4aed8221cbebdc7ee23ce10c2b6",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/08-01/started.json",
+      "sha256": "92a48c63a832aa626911ce914c9038c4702df76984316bdd97998879ddf622ea",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/08-01/started.json",
+      "source_sha256": "92a48c63a832aa626911ce914c9038c4702df76984316bdd97998879ddf622ea",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/08-02/complete.json",
+      "sha256": "6f586002aea555a0e3aac721c72a44b3139502ecd794fbc674890fe859173b96",
+      "bytes": 8077,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/08-02/complete.json",
+      "source_sha256": "6f586002aea555a0e3aac721c72a44b3139502ecd794fbc674890fe859173b96",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/08-02/predictions.csv.gz",
+      "sha256": "7f338d31a5a1f04f36b086a801c9d8fe72963f795bec8da25f59bc72a9e7e58a",
+      "bytes": 27252,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/08-02/predictions.csv.gz",
+      "source_sha256": "7f338d31a5a1f04f36b086a801c9d8fe72963f795bec8da25f59bc72a9e7e58a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/08-02/started.json",
+      "sha256": "cef16082d71dd8d5a6a3788994f93e43e35b2387f0b12e49641270e0f1eca88f",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/08-02/started.json",
+      "source_sha256": "cef16082d71dd8d5a6a3788994f93e43e35b2387f0b12e49641270e0f1eca88f",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/08-03/complete.json",
+      "sha256": "d3cce7733e13238b62ab6704299615ead052732a1e974b5ead9f5abdb34e6241",
+      "bytes": 8077,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/08-03/complete.json",
+      "source_sha256": "d3cce7733e13238b62ab6704299615ead052732a1e974b5ead9f5abdb34e6241",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/08-03/predictions.csv.gz",
+      "sha256": "f47263bd1089a06dfc1d176ead1d6df1ae50ec89bcc134c2750477bc896b7300",
+      "bytes": 9892,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/08-03/predictions.csv.gz",
+      "source_sha256": "f47263bd1089a06dfc1d176ead1d6df1ae50ec89bcc134c2750477bc896b7300",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/08-03/started.json",
+      "sha256": "f657331e31bc0ef4200cf06c4722a778496a9c801d7f809a60ef5f03f6a25533",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/08-03/started.json",
+      "source_sha256": "f657331e31bc0ef4200cf06c4722a778496a9c801d7f809a60ef5f03f6a25533",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/11-01/complete.json",
+      "sha256": "0e16221bc19e1cdf712e197ec99f1f1ee0854e458f180f4db9082ef06b7a0fad",
+      "bytes": 8072,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/11-01/complete.json",
+      "source_sha256": "0e16221bc19e1cdf712e197ec99f1f1ee0854e458f180f4db9082ef06b7a0fad",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/11-01/predictions.csv.gz",
+      "sha256": "b2f998ee77d997acd6b323a3f90b4071ba7b77c8b90762277e49e05f458d4e2b",
+      "bytes": 57166,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/11-01/predictions.csv.gz",
+      "source_sha256": "b2f998ee77d997acd6b323a3f90b4071ba7b77c8b90762277e49e05f458d4e2b",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/11-01/started.json",
+      "sha256": "c2147c98053f14688629354cac858c11253665ca7950f3c7e131b8db2673b65f",
+      "bytes": 4663,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/11-01/started.json",
+      "source_sha256": "c2147c98053f14688629354cac858c11253665ca7950f3c7e131b8db2673b65f",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/11-02/complete.json",
+      "sha256": "91fefaded81b3ef3f6335c9de0328735f13cf6b4602f3fa95819c04e32d46c8a",
+      "bytes": 8081,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/11-02/complete.json",
+      "source_sha256": "91fefaded81b3ef3f6335c9de0328735f13cf6b4602f3fa95819c04e32d46c8a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/11-02/predictions.csv.gz",
+      "sha256": "98a5c94d8af52fed7b16658e3140523add67b6094596ad6911180b324a2b7985",
+      "bytes": 424,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/11-02/predictions.csv.gz",
+      "source_sha256": "98a5c94d8af52fed7b16658e3140523add67b6094596ad6911180b324a2b7985",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/11-02/started.json",
+      "sha256": "d0b85c922badfeb2ebe8072d3eabfed8628ba51e7ba3556bd5dce07db855a868",
+      "bytes": 4665,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/11-02/started.json",
+      "source_sha256": "d0b85c922badfeb2ebe8072d3eabfed8628ba51e7ba3556bd5dce07db855a868",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/12-01/complete.json",
+      "sha256": "5cd1c5dc9d2ad2bed35add6c9e8ba35393924beb4c8dc6ea9c06b2d763cfca8e",
+      "bytes": 8082,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/12-01/complete.json",
+      "source_sha256": "5cd1c5dc9d2ad2bed35add6c9e8ba35393924beb4c8dc6ea9c06b2d763cfca8e",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/12-01/predictions.csv.gz",
+      "sha256": "4c94ad7702c048240daee537e6a63fcf7033a2b0d8c68bb62bd7dd9bcd8ae101",
+      "bytes": 42575,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/12-01/predictions.csv.gz",
+      "source_sha256": "4c94ad7702c048240daee537e6a63fcf7033a2b0d8c68bb62bd7dd9bcd8ae101",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/12-01/started.json",
+      "sha256": "7bc3e753548e3e99cd1b590f31b436598ba86f490d7012c81375906cea20c566",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/12-01/started.json",
+      "source_sha256": "7bc3e753548e3e99cd1b590f31b436598ba86f490d7012c81375906cea20c566",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/12-02/complete.json",
+      "sha256": "e45a32c855d4faf016df0a4d69f0453d0704b774a8adc7f8e30d33dfa4583abd",
+      "bytes": 8073,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/12-02/complete.json",
+      "source_sha256": "e45a32c855d4faf016df0a4d69f0453d0704b774a8adc7f8e30d33dfa4583abd",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/12-02/predictions.csv.gz",
+      "sha256": "7eb9ac9f94646c3df544fbe413c91588f52f2b1c29ed5a851ffdda95df0430d8",
+      "bytes": 1590,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/12-02/predictions.csv.gz",
+      "source_sha256": "7eb9ac9f94646c3df544fbe413c91588f52f2b1c29ed5a851ffdda95df0430d8",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/12-02/started.json",
+      "sha256": "7e3a6d554ba87a010f8b561878cc2f1a75852603e6e14c4036508edb66de1105",
+      "bytes": 4666,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/12-02/started.json",
+      "source_sha256": "7e3a6d554ba87a010f8b561878cc2f1a75852603e6e14c4036508edb66de1105",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-01/complete.json",
+      "sha256": "b11bfc2cba61f1ff89f2101a0e79cb19ed23cfc47f668d08dd8f01567e021813",
+      "bytes": 8052,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-01/complete.json",
+      "source_sha256": "b11bfc2cba61f1ff89f2101a0e79cb19ed23cfc47f668d08dd8f01567e021813",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-01/predictions.csv.gz",
+      "sha256": "32c6d5cafb66c53a37daf205f68cc5fcaac0baedf272c16332900a56d5c58bd5",
+      "bytes": 83466,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-01/predictions.csv.gz",
+      "source_sha256": "32c6d5cafb66c53a37daf205f68cc5fcaac0baedf272c16332900a56d5c58bd5",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-01/started.json",
+      "sha256": "121727580d3f9d2839b77a3c3e8bdae2fab88a9ae501b4777090bf41427cf9a8",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-01/started.json",
+      "source_sha256": "121727580d3f9d2839b77a3c3e8bdae2fab88a9ae501b4777090bf41427cf9a8",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-02/complete.json",
+      "sha256": "a36db39a94de9707531cac5d2c18dbc51cccab1b8aa73bf11ba6d453811f2421",
+      "bytes": 8061,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-02/complete.json",
+      "source_sha256": "a36db39a94de9707531cac5d2c18dbc51cccab1b8aa73bf11ba6d453811f2421",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-02/predictions.csv.gz",
+      "sha256": "f3bb21ff396af7989a8b8876db402b6839908307217dab95a08a6ddb2aeb2f11",
+      "bytes": 281940,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-02/predictions.csv.gz",
+      "source_sha256": "f3bb21ff396af7989a8b8876db402b6839908307217dab95a08a6ddb2aeb2f11",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-02/started.json",
+      "sha256": "50b941d6eedfa599e2a0a2e577d35e384fb65e86573bcd0a10c1b43473b1972c",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-02/started.json",
+      "source_sha256": "50b941d6eedfa599e2a0a2e577d35e384fb65e86573bcd0a10c1b43473b1972c",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-03/complete.json",
+      "sha256": "fe8db555d6a6e90d1fb9119f4c08b7bf98716898d9a3943a6a6089678e377859",
+      "bytes": 8066,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-03/complete.json",
+      "source_sha256": "fe8db555d6a6e90d1fb9119f4c08b7bf98716898d9a3943a6a6089678e377859",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-03/predictions.csv.gz",
+      "sha256": "8d2eb6fc2dc05db1cc2cfc0bec8b2e64ef1f8efa83960c169f2be6da10e21803",
+      "bytes": 282299,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-03/predictions.csv.gz",
+      "source_sha256": "8d2eb6fc2dc05db1cc2cfc0bec8b2e64ef1f8efa83960c169f2be6da10e21803",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-03/started.json",
+      "sha256": "5146f6a81fc99445663ea1e44d4952105d53a1f49b39d79c5cfce8c95094a6b2",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-03/started.json",
+      "source_sha256": "5146f6a81fc99445663ea1e44d4952105d53a1f49b39d79c5cfce8c95094a6b2",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-04/complete.json",
+      "sha256": "04140a21d6cb2eb523268d966495d97d44957032cd2e33b820788674900ffc47",
+      "bytes": 8068,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-04/complete.json",
+      "source_sha256": "04140a21d6cb2eb523268d966495d97d44957032cd2e33b820788674900ffc47",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-04/predictions.csv.gz",
+      "sha256": "f9f24d74d08d24a36c5c182367ed12fea56371e93caee8a565f85ce24a311758",
+      "bytes": 130015,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-04/predictions.csv.gz",
+      "source_sha256": "f9f24d74d08d24a36c5c182367ed12fea56371e93caee8a565f85ce24a311758",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-04/started.json",
+      "sha256": "64ee38d3b1b21d39ae388760ff995c4332779b6115742d1e3f300987c0fe90a9",
+      "bytes": 4669,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-04/started.json",
+      "source_sha256": "64ee38d3b1b21d39ae388760ff995c4332779b6115742d1e3f300987c0fe90a9",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-05/complete.json",
+      "sha256": "703a9abfca67f641cf3328ef2312a4b5ad7ff25632363fa6d21ff7fe6b677b7a",
+      "bytes": 8081,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-05/complete.json",
+      "source_sha256": "703a9abfca67f641cf3328ef2312a4b5ad7ff25632363fa6d21ff7fe6b677b7a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-05/predictions.csv.gz",
+      "sha256": "18f209d46084afd73c73398e27a64b80a7da3e7d5da7e3fc400bf26e132e259d",
+      "bytes": 161288,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-05/predictions.csv.gz",
+      "source_sha256": "18f209d46084afd73c73398e27a64b80a7da3e7d5da7e3fc400bf26e132e259d",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-05/started.json",
+      "sha256": "b9cf225bacedebae8bd2a4701602e4e7888c4a88dc1276662fd436e2b675f266",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-05/started.json",
+      "source_sha256": "b9cf225bacedebae8bd2a4701602e4e7888c4a88dc1276662fd436e2b675f266",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-06/complete.json",
+      "sha256": "93c8623a6bba4facfb98437fd74e4e491103c3490936c30b05bbf95601a81c7b",
+      "bytes": 8052,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-06/complete.json",
+      "source_sha256": "93c8623a6bba4facfb98437fd74e4e491103c3490936c30b05bbf95601a81c7b",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-06/predictions.csv.gz",
+      "sha256": "05448575cbf56517c07591e41870239e49e42eee83b5582ff69eca0a5b2ddc8b",
+      "bytes": 86031,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-06/predictions.csv.gz",
+      "source_sha256": "05448575cbf56517c07591e41870239e49e42eee83b5582ff69eca0a5b2ddc8b",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-06/started.json",
+      "sha256": "aba320b6b8ea4e9515f64656e67d24d33478d4806884ddeb4d26dae62c827f4e",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-06/started.json",
+      "source_sha256": "aba320b6b8ea4e9515f64656e67d24d33478d4806884ddeb4d26dae62c827f4e",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-07/complete.json",
+      "sha256": "16c2125a32c8bda48e55590efd4c8d230644ff8f2dab2a9792ef7ce65f680e40",
+      "bytes": 8074,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-07/complete.json",
+      "source_sha256": "16c2125a32c8bda48e55590efd4c8d230644ff8f2dab2a9792ef7ce65f680e40",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-07/predictions.csv.gz",
+      "sha256": "9b05a3e04632151ff600880fd25f21d0dc39a226951fe8f5c749d2ef67f79608",
+      "bytes": 66688,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-07/predictions.csv.gz",
+      "source_sha256": "9b05a3e04632151ff600880fd25f21d0dc39a226951fe8f5c749d2ef67f79608",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-07/started.json",
+      "sha256": "41e9dd963bc1532b2e7856e82f94710508208ac144ece741a5a3ecdd5c5a7e12",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-07/started.json",
+      "source_sha256": "41e9dd963bc1532b2e7856e82f94710508208ac144ece741a5a3ecdd5c5a7e12",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-08/complete.json",
+      "sha256": "d7d5aa408d60a8ef155bd2a3f0e292c2cec23eba0c4cee5a43dc04d724163dde",
+      "bytes": 8072,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-08/complete.json",
+      "source_sha256": "d7d5aa408d60a8ef155bd2a3f0e292c2cec23eba0c4cee5a43dc04d724163dde",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-08/predictions.csv.gz",
+      "sha256": "b608383d587108e6eddc0eef81b35aa2819e183da67f576a0ea58ba198abce69",
+      "bytes": 237496,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-08/predictions.csv.gz",
+      "source_sha256": "b608383d587108e6eddc0eef81b35aa2819e183da67f576a0ea58ba198abce69",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-08/started.json",
+      "sha256": "52afbcda816566d73ffddc1d35d84f548b0f178cd0a5719378b002b8a8cf4a42",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-08/started.json",
+      "source_sha256": "52afbcda816566d73ffddc1d35d84f548b0f178cd0a5719378b002b8a8cf4a42",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-09/complete.json",
+      "sha256": "5d78e965a41fd57fa6804478f569fb3b3b2a5f0a7379e76c086a6e7ee5c25cbe",
+      "bytes": 8049,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-09/complete.json",
+      "source_sha256": "5d78e965a41fd57fa6804478f569fb3b3b2a5f0a7379e76c086a6e7ee5c25cbe",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-09/predictions.csv.gz",
+      "sha256": "3b1eaad766010b42185d9e4d272d26a83c598723aa26fe14133b27c600218f1d",
+      "bytes": 141113,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-09/predictions.csv.gz",
+      "source_sha256": "3b1eaad766010b42185d9e4d272d26a83c598723aa26fe14133b27c600218f1d",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/13-09/started.json",
+      "sha256": "b75c85afde30f131f5f92bb4533e64312c468d50c39eccabdbaa1d02b27e9254",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/13-09/started.json",
+      "source_sha256": "b75c85afde30f131f5f92bb4533e64312c468d50c39eccabdbaa1d02b27e9254",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/14-01/complete.json",
+      "sha256": "24c67ac3c50a854389d46afe9e3844f6882d18e990ccbebed043e5f7fa9799cd",
+      "bytes": 8081,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/14-01/complete.json",
+      "source_sha256": "24c67ac3c50a854389d46afe9e3844f6882d18e990ccbebed043e5f7fa9799cd",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/14-01/predictions.csv.gz",
+      "sha256": "6422f471ce9e62d7f47ade451c2abd3bd16a6cc576b30f563294801391d26e44",
+      "bytes": 109043,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/14-01/predictions.csv.gz",
+      "source_sha256": "6422f471ce9e62d7f47ade451c2abd3bd16a6cc576b30f563294801391d26e44",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/14-01/started.json",
+      "sha256": "a8d4e02d51a1c9bd5c2b43ae74e41b9a50eef382e8021dd0e8fa94f50576126c",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/14-01/started.json",
+      "source_sha256": "a8d4e02d51a1c9bd5c2b43ae74e41b9a50eef382e8021dd0e8fa94f50576126c",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/14-02/complete.json",
+      "sha256": "84c8e480b01d23b68727956d3f76f125ca8b6219d8d3f9d68d0ee8b17e9573d8",
+      "bytes": 8099,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/14-02/complete.json",
+      "source_sha256": "84c8e480b01d23b68727956d3f76f125ca8b6219d8d3f9d68d0ee8b17e9573d8",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/14-02/predictions.csv.gz",
+      "sha256": "dde0af4fd45859c8d93efee09bf1ca6971d0ac3a34e384e0adfc6de872fc2a3e",
+      "bytes": 331906,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/14-02/predictions.csv.gz",
+      "source_sha256": "dde0af4fd45859c8d93efee09bf1ca6971d0ac3a34e384e0adfc6de872fc2a3e",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/14-02/started.json",
+      "sha256": "d962a3f0b675cdedde7533c4d106b15149d160dba8afe97e7c47224a0d9bd97a",
+      "bytes": 4669,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/14-02/started.json",
+      "source_sha256": "d962a3f0b675cdedde7533c4d106b15149d160dba8afe97e7c47224a0d9bd97a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/14-03/complete.json",
+      "sha256": "c07caf419f423b0d6382a7b9bc61336f85bc8c6c45bb56740c75b6cda714b862",
+      "bytes": 8017,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/14-03/complete.json",
+      "source_sha256": "c07caf419f423b0d6382a7b9bc61336f85bc8c6c45bb56740c75b6cda714b862",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/14-03/predictions.csv.gz",
+      "sha256": "2b4fc35312cfd4360e903703ccf430b9f6af25d34f88ec2d18fd3e96a41e9c2b",
+      "bytes": 245147,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/14-03/predictions.csv.gz",
+      "source_sha256": "2b4fc35312cfd4360e903703ccf430b9f6af25d34f88ec2d18fd3e96a41e9c2b",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/14-03/started.json",
+      "sha256": "ee0d0592830a4a158d7142b722c22f35c08626a464a974eb2d97727033de6ae4",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/14-03/started.json",
+      "source_sha256": "ee0d0592830a4a158d7142b722c22f35c08626a464a974eb2d97727033de6ae4",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/15-01/complete.json",
+      "sha256": "48a709344fb4a2caec8446b557f2f28a3f84f5fbf5201259d4aa49261918be64",
+      "bytes": 8055,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/15-01/complete.json",
+      "source_sha256": "48a709344fb4a2caec8446b557f2f28a3f84f5fbf5201259d4aa49261918be64",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/15-01/predictions.csv.gz",
+      "sha256": "ab897fb40a4e2e15fed2a37c4f6dbd48371a8e0ee2f4d410b0a9e603e52691ce",
+      "bytes": 143478,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/15-01/predictions.csv.gz",
+      "source_sha256": "ab897fb40a4e2e15fed2a37c4f6dbd48371a8e0ee2f4d410b0a9e603e52691ce",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/15-01/started.json",
+      "sha256": "4d6195356b691ca2158aa59c5d0b338d16269d7a32ae9584dce2f0974b01cad3",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/15-01/started.json",
+      "source_sha256": "4d6195356b691ca2158aa59c5d0b338d16269d7a32ae9584dce2f0974b01cad3",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/15-02/complete.json",
+      "sha256": "f8fa92bf6df95be8aab509abbc4d6ff74f738057c0ea7cefdde5d7920cf32f3c",
+      "bytes": 8068,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/15-02/complete.json",
+      "source_sha256": "f8fa92bf6df95be8aab509abbc4d6ff74f738057c0ea7cefdde5d7920cf32f3c",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/15-02/predictions.csv.gz",
+      "sha256": "d4c5500a3b69c92e43c306af25ba99ef134b01ed7d49bde57c0d9471fbdbd96b",
+      "bytes": 125189,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/15-02/predictions.csv.gz",
+      "source_sha256": "d4c5500a3b69c92e43c306af25ba99ef134b01ed7d49bde57c0d9471fbdbd96b",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/15-02/started.json",
+      "sha256": "1e9b3f75ea6818fa0922d77f6e83553fff3b6b33fa9c7b2ef13f2003859ca037",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/15-02/started.json",
+      "source_sha256": "1e9b3f75ea6818fa0922d77f6e83553fff3b6b33fa9c7b2ef13f2003859ca037",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/15-03/complete.json",
+      "sha256": "db79581bcb46172c92414f6bcc4f53be6dd093dd2c5d1c6c3320615026d23cf7",
+      "bytes": 8069,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/15-03/complete.json",
+      "source_sha256": "db79581bcb46172c92414f6bcc4f53be6dd093dd2c5d1c6c3320615026d23cf7",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/15-03/predictions.csv.gz",
+      "sha256": "895d96927d5a140a40731ddfc81e1be22508c6ea2ae43c7392e114da3f2ea64d",
+      "bytes": 135666,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/15-03/predictions.csv.gz",
+      "source_sha256": "895d96927d5a140a40731ddfc81e1be22508c6ea2ae43c7392e114da3f2ea64d",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/15-03/started.json",
+      "sha256": "46ecb3418f49f3700f5d3925e7cf6b789063f06a18a7cc6cfef39575ade73d69",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/15-03/started.json",
+      "source_sha256": "46ecb3418f49f3700f5d3925e7cf6b789063f06a18a7cc6cfef39575ade73d69",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-01/complete.json",
+      "sha256": "19a1e827f349869780d3bf5c8421b7793a2c07a506b8a406ab6a3259dce524b9",
+      "bytes": 8074,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-01/complete.json",
+      "source_sha256": "19a1e827f349869780d3bf5c8421b7793a2c07a506b8a406ab6a3259dce524b9",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-01/predictions.csv.gz",
+      "sha256": "e9aae185c36543fbd4d24d57001c4be41f1fa8746c77f81db2d9f48f0f4b8135",
+      "bytes": 67563,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-01/predictions.csv.gz",
+      "source_sha256": "e9aae185c36543fbd4d24d57001c4be41f1fa8746c77f81db2d9f48f0f4b8135",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-01/started.json",
+      "sha256": "3e9db3b616eb48d47adfb42502b62438bdb90281d361121c81978852b8b4c917",
+      "bytes": 4667,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-01/started.json",
+      "source_sha256": "3e9db3b616eb48d47adfb42502b62438bdb90281d361121c81978852b8b4c917",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-02/complete.json",
+      "sha256": "517bf894572521f58735af657c8d84b3c39b5e53b0ccab474e6213d097f5e6a4",
+      "bytes": 8071,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-02/complete.json",
+      "source_sha256": "517bf894572521f58735af657c8d84b3c39b5e53b0ccab474e6213d097f5e6a4",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-02/predictions.csv.gz",
+      "sha256": "8c49ad0e9a69129b5095558853931ee15e72a81e2f05a9b5713634b7d89853a6",
+      "bytes": 283,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-02/predictions.csv.gz",
+      "source_sha256": "8c49ad0e9a69129b5095558853931ee15e72a81e2f05a9b5713634b7d89853a6",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-02/started.json",
+      "sha256": "ab0aa87c4dd3b7d1aca4724813d8b851253603dd2e59a13f066eac7391704641",
+      "bytes": 4665,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-02/started.json",
+      "source_sha256": "ab0aa87c4dd3b7d1aca4724813d8b851253603dd2e59a13f066eac7391704641",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-03/complete.json",
+      "sha256": "16e051378595318930159160ae1132f48132f2a2f2b684912820d2c7d923b75d",
+      "bytes": 8085,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-03/complete.json",
+      "source_sha256": "16e051378595318930159160ae1132f48132f2a2f2b684912820d2c7d923b75d",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-03/predictions.csv.gz",
+      "sha256": "59d74e55b7e9fec2dbf408baffa30c76eee2eacf4a4b2729ddecc35fdda9a7dd",
+      "bytes": 574,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-03/predictions.csv.gz",
+      "source_sha256": "59d74e55b7e9fec2dbf408baffa30c76eee2eacf4a4b2729ddecc35fdda9a7dd",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-03/started.json",
+      "sha256": "7e3e836c228125b5bca8eb554dad7e5bd977c07667cd96cab5d3fcbc6e259344",
+      "bytes": 4666,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-03/started.json",
+      "source_sha256": "7e3e836c228125b5bca8eb554dad7e5bd977c07667cd96cab5d3fcbc6e259344",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-04/complete.json",
+      "sha256": "b4fcb9f232ccca345b93bb0d20aae9abb1fa9e7710df1c4795958b0c6f22c6c5",
+      "bytes": 8079,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-04/complete.json",
+      "source_sha256": "b4fcb9f232ccca345b93bb0d20aae9abb1fa9e7710df1c4795958b0c6f22c6c5",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-04/predictions.csv.gz",
+      "sha256": "727c59483fa18e5b3ce0bfdb8bbde513c180a5fc8f4d4d8fd1deb50b816c93eb",
+      "bytes": 222,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-04/predictions.csv.gz",
+      "source_sha256": "727c59483fa18e5b3ce0bfdb8bbde513c180a5fc8f4d4d8fd1deb50b816c93eb",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/16-04/started.json",
+      "sha256": "9f1677551325c75b56a1149d4ec063af0bc9f6b0bd87d9dbc91fe37af59816bf",
+      "bytes": 4665,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/16-04/started.json",
+      "source_sha256": "9f1677551325c75b56a1149d4ec063af0bc9f6b0bd87d9dbc91fe37af59816bf",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/17-01/complete.json",
+      "sha256": "68b0ceb0390468358d90af261f920295712707ebd019df66875a463aee3e5ad3",
+      "bytes": 8055,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/17-01/complete.json",
+      "source_sha256": "68b0ceb0390468358d90af261f920295712707ebd019df66875a463aee3e5ad3",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/17-01/predictions.csv.gz",
+      "sha256": "f5a53b6ee33841978549e3391d22421fac7eec54faadd514a3d60b6276944c52",
+      "bytes": 237797,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/17-01/predictions.csv.gz",
+      "source_sha256": "f5a53b6ee33841978549e3391d22421fac7eec54faadd514a3d60b6276944c52",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/17-01/started.json",
+      "sha256": "786d93a4765168bcf285f73e9ec1ed0dca6790814f95b1754850f2a615b6fc2c",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/17-01/started.json",
+      "source_sha256": "786d93a4765168bcf285f73e9ec1ed0dca6790814f95b1754850f2a615b6fc2c",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/17-02/complete.json",
+      "sha256": "caec07852796b4652d658e51f435625d462f8c0934e60851caed6706b40b401a",
+      "bytes": 8053,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/17-02/complete.json",
+      "source_sha256": "caec07852796b4652d658e51f435625d462f8c0934e60851caed6706b40b401a",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/17-02/predictions.csv.gz",
+      "sha256": "c49583abfdb4ff17245a116cc2f56e1ed50cd05ee1851f22fd70eab6c6bebcfe",
+      "bytes": 135300,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/17-02/predictions.csv.gz",
+      "source_sha256": "c49583abfdb4ff17245a116cc2f56e1ed50cd05ee1851f22fd70eab6c6bebcfe",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/folds/17-02/started.json",
+      "sha256": "8b2f2083ea829c1cbfe861d3464765ab472b8c54c5806357036f14b0581dd3ea",
+      "bytes": 4668,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/folds/17-02/started.json",
+      "source_sha256": "8b2f2083ea829c1cbfe861d3464765ab472b8c54c5806357036f14b0581dd3ea",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/input_sha256.json",
+      "sha256": "8caab9848ed1560bc7f6a9966825ab094675bdd57f90d7647ddb4b24aa0ac4a5",
+      "bytes": 1487,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/input_sha256.json",
+      "source_sha256": "8caab9848ed1560bc7f6a9966825ab094675bdd57f90d7647ddb4b24aa0ac4a5",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/methods.txt",
+      "sha256": "d30a6bfdd2bb9f2fde63655fb2dc6e7e472f75bddcff54d746da2a73889f8696",
+      "bytes": 2708,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/methods.txt",
+      "source_sha256": "d30a6bfdd2bb9f2fde63655fb2dc6e7e472f75bddcff54d746da2a73889f8696",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/paired_capture_differences.csv",
+      "sha256": "0b5ef510d00fee4581793e5da0c684e4c0024db0b2c013e069ede58e083586e2",
+      "bytes": 785,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/paired_capture_differences.csv",
+      "source_sha256": "0b5ef510d00fee4581793e5da0c684e4c0024db0b2c013e069ede58e083586e2",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/plot_regional_validation.py",
+      "sha256": "1c46f21bd2c9162674c8bdddb09f4a420d84fc54c7170a9520922c7b128340fe",
+      "bytes": 3188,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/portable/plot_regional_validation.py",
+      "source_sha256": "1c46f21bd2c9162674c8bdddb09f4a420d84fc54c7170a9520922c7b128340fe",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/prediction_freeze.json",
+      "sha256": "f8a69302811c3329c6dde8847a1f807f6f19eacf5677a065fd7c2aeb98140e52",
+      "bytes": 700,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/prediction_freeze.json",
+      "source_sha256": "f8a69302811c3329c6dde8847a1f807f6f19eacf5677a065fd7c2aeb98140e52",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/predictions_fixed.csv.gz",
+      "sha256": "131d42df76b14d28ed8be214e5ef87c4f88a9b6800dd3082e390d85a448009a7",
+      "bytes": 3912567,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/predictions_fixed.csv.gz",
+      "source_sha256": "131d42df76b14d28ed8be214e5ef87c4f88a9b6800dd3082e390d85a448009a7",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/rankings_fixed.csv.gz",
+      "sha256": "8996a12ad889573122a16e8f3b2c0145249c4b7a2f05ff18c1a15c44737f8309",
+      "bytes": 21405016,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/rankings_fixed.csv.gz",
+      "source_sha256": "8996a12ad889573122a16e8f3b2c0145249c4b7a2f05ff18c1a15c44737f8309",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/regional_summary.csv",
+      "sha256": "36e414b2b370bcd9ccd40955de2f5058906620c32cb647b9e3296ba43a2caa91",
+      "bytes": 6185,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/regional_summary.csv",
+      "source_sha256": "36e414b2b370bcd9ccd40955de2f5058906620c32cb647b9e3296ba43a2caa91",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/release_script_sha256.json",
+      "sha256": "1f011c4f996d4c2a16b0e78945af28c331c2135cbdd0017eb7f03bda798bdc63",
+      "bytes": 693,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/release_script_sha256.json",
+      "source_sha256": "1f011c4f996d4c2a16b0e78945af28c331c2135cbdd0017eb7f03bda798bdc63",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/results.txt",
+      "sha256": "623c5018d6dd32b0f025395b43d535ea827186af931d2b92d6d0da31cc53ee11",
+      "bytes": 2007,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/results.txt",
+      "source_sha256": "623c5018d6dd32b0f025395b43d535ea827186af931d2b92d6d0da31cc53ee11",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/run_regional_validation.py",
+      "sha256": "ac774aa4b91164e00d19dc6ddbb67d0392b33d7056985be0d507c44cefa16ef5",
+      "bytes": 9080,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/portable/run_regional_validation.py",
+      "source_sha256": "ac774aa4b91164e00d19dc6ddbb67d0392b33d7056985be0d507c44cefa16ef5",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/test_event_predictions.csv",
+      "sha256": "95b7f3c0bfe118590ee846cde0cae4240e55d2f287b4bfddba8006d6433ad1fc",
+      "bytes": 13504,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/test_event_predictions.csv",
+      "source_sha256": "95b7f3c0bfe118590ee846cde0cae4240e55d2f287b4bfddba8006d6433ad1fc",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "regional_validation/validation_report.json",
+      "sha256": "5439313973af5d2d1dc375587491228fdf2c198cf148d9a3491f807b469057a2",
+      "bytes": 612,
+      "source": "<workspace>/work/nc-revision-2026-11-03/regional_validation/validation_report.json",
+      "source_sha256": "5439313973af5d2d1dc375587491228fdf2c198cf148d9a3491f807b469057a2",
+      "source_bytes_unchanged": true
+    },
+    {
+      "path": "validate_portable_release.py",
+      "sha256": "6b354660e06d06dbea478d78a8f7da7c65c345c204d3cae6eb71352c0eb17eac",
+      "bytes": 9826,
+      "release_change": "New release assembly, reproduction instruction, checksum-lineage or isolated-validation artifact."
+    }
+  ],
+  "self_hash_note": "This manifest excludes itself and SHA256SUMS.txt. SHA256SUMS.txt covers this manifest."
+}

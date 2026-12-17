@@ -1,0 +1,12 @@
+{
+  "geometry_evaluation.csv.gz": {
+    "source_path": "<workspace>/outputs/glacier_masoud_revision_2026-11-02/Supplementary_Software/figure_sources/statistics/data/geometry_evaluation.csv.gz",
+    "sha256": "35e916c14e74c89531e6b16956def75c8d7f645dcba0be8ab5b8c549e9b53b39",
+    "bytes": 4370534
+  },
+  "frozen_evaluation.csv.gz": {
+    "source_path": "<workspace>/outputs/glacier_masoud_revision_2026-11-02/Supplementary_Software/figure_sources/statistics/data/frozen_evaluation.csv.gz",
+    "sha256": "346d4465923d3d50527bf9001e53c1b80454870f6a07c7a22f6b15899040a4d8",
+    "bytes": 7339540
+  }
+}

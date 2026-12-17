@@ -1,0 +1,275 @@
+{
+  "python": "3.12.7",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2",
+    "tifffile": "2026.10.15",
+    "pyproj": "3.8.0",
+    "Pillow": "13.0.0"
+  },
+  "bundled_inputs_verified": 83,
+  "figure_count": 9,
+  "fit_or_permutation_runs": 0,
+  "network_requests": 0,
+  "main_figure_asset_order": [
+    "Fig1",
+    "Fig2",
+    "ED_Fig1",
+    "Fig6",
+    "Fig3",
+    "Fig4"
+  ],
+  "extended_data_asset_order": [
+    "ED_Fig2",
+    "ED_Fig4",
+    "ED_Fig3"
+  ],
+  "artifacts": [
+    {
+      "file": "Fig1.pdf",
+      "bytes": 34792,
+      "sha256": "720ae39ce05fd40465b0df114f602607e70069d7db7a67293b8a0bc3590ce350"
+    },
+    {
+      "file": "Fig1.png",
+      "bytes": 472339,
+      "sha256": "624380940a46bc54f0906a52371776a84ae2f9cd6ef1c7b46603c311980bcfb8"
+    },
+    {
+      "file": "Fig1.svg",
+      "bytes": 15116,
+      "sha256": "043b1775e4f7ff22a50e162b3b66c09d8c9c42c1f300a02c9fd22f28403d716e"
+    },
+    {
+      "file": "Fig2.pdf",
+      "bytes": 25654,
+      "sha256": "6b0a20f2c0f619a3cbccaeeca2efb09b08bc48b905dcb0e165fc33006bf08fe4"
+    },
+    {
+      "file": "Fig2.png",
+      "bytes": 1293844,
+      "sha256": "eb86057863d895700bd1e26b3a5a0e6bd81ee5f200eabf421ece3e2a55379a20"
+    },
+    {
+      "file": "Fig2.svg",
+      "bytes": 48829,
+      "sha256": "2525fdbaec6bcb0f5a152ae660a5bd0444b7a1df295be63d137c053816170296"
+    },
+    {
+      "file": "ED_Fig1.pdf",
+      "bytes": 33419,
+      "sha256": "7406352fc25b3c493cb14e2e17390563a0491a8243ea39d2b689d5af85642686"
+    },
+    {
+      "file": "ED_Fig1.png",
+      "bytes": 556530,
+      "sha256": "44b79e346d996ebd6970b09762312a6edd8389a154c9d2d83a00e528913272ee"
+    },
+    {
+      "file": "ED_Fig1.svg",
+      "bytes": 50137,
+      "sha256": "0f2df02f1d6540448f3e0793b8fd0e62437ed79f27038028c20d03721f0f69e2"
+    },
+    {
+      "file": "Fig6.pdf",
+      "bytes": 306292,
+      "sha256": "c4d9723bcac8a4be4ad7854dd30208137aedc65c5969a49ca7a4282ce678261d"
+    },
+    {
+      "file": "Fig6.png",
+      "bytes": 919477,
+      "sha256": "56d87005c450be5d601570da335ecfa580c4d754fb060ff99c7d620a745a8222"
+    },
+    {
+      "file": "Fig6.svg",
+      "bytes": 620273,
+      "sha256": "89cf8e3b94b1a45a0941802837aae995ed3c8a86956ac10c09308a6d454bab52"
+    },
+    {
+      "file": "Fig3.pdf",
+      "bytes": 26360,
+      "sha256": "0c1732f5779c36e30d494bae1cdaf2572a09b1af6779431ecb8c5d2933413562"
+    },
+    {
+      "file": "Fig3.png",
+      "bytes": 1298048,
+      "sha256": "023a141bc95650fa19b443ba10a2b9db7a0d08bf9b3d6c67cfe84af5a144f4c3"
+    },
+    {
+      "file": "Fig3.svg",
+      "bytes": 50619,
+      "sha256": "a92a733c80895ccf79a63fadddd67290a1036b423ac11dcefefa5a23357a2951"
+    },
+    {
+      "file": "Fig4.pdf",
+      "bytes": 3575119,
+      "sha256": "bf07a9c3dde630b182f003b6d6fcd3ecf23c6426ede47dbb0c59db182e0604e1"
+    },
+    {
+      "file": "Fig4.png",
+      "bytes": 4766169,
+      "sha256": "2c22a53c368e5348393dc461991314bf58b3321ce977a8f27f26aa9e2126b9a6"
+    },
+    {
+      "file": "Fig4.svg",
+      "bytes": 5545609,
+      "sha256": "999bee04262b2a0e1ebeb633bf02c34d315b3bbbfe8639b788a21fd382a207c0"
+    },
+    {
+      "file": "ED_Fig2.pdf",
+      "bytes": 27415,
+      "sha256": "67c15d6d2032e3d75a0ba413d185bb928dffbdf0c682012cd3677b899b3a5341"
+    },
+    {
+      "file": "ED_Fig2.png",
+      "bytes": 335154,
+      "sha256": "fb5821148fe71979c58030a751235c5513689f86eddb60883fc99f1efe2811fe"
+    },
+    {
+      "file": "ED_Fig2.svg",
+      "bytes": 24838,
+      "sha256": "9dd0a2e8df22393525b0433b32479633535eb307e4ca3697ce25d4a3ab4558d7"
+    },
+    {
+      "file": "ED_Fig4.pdf",
+      "bytes": 31277,
+      "sha256": "b10c63012071721a81d998da1bc693002bd984ef10592e2cf2d49c554b127817"
+    },
+    {
+      "file": "ED_Fig4.png",
+      "bytes": 1308056,
+      "sha256": "3fe1b95592466c73d1d0e8f1586add20ebc8f38cf4b5fadbdb58161a9b2c64b9"
+    },
+    {
+      "file": "ED_Fig4.svg",
+      "bytes": 62428,
+      "sha256": "6b6f4baf4f8ffd7e4189a5542ef778e083a9d36801f8de80b2863ddd5d344d9f"
+    },
+    {
+      "file": "ED_Fig3.pdf",
+      "bytes": 25162,
+      "sha256": "f2f0250cdbfbef0f09534d1f6d5738c4b00391209689820a6e403f0d507afede"
+    },
+    {
+      "file": "ED_Fig3.png",
+      "bytes": 370917,
+      "sha256": "8b9c578e5d6a05db7a2f7e57faae180bb409b4cfdafaf5c6cee759bd01ed95d6"
+    },
+    {
+      "file": "ED_Fig3.svg",
+      "bytes": 34352,
+      "sha256": "7e5f24b717d26811610287bf32252d470ece34a865eabff0b25d1279cb4c9d4c"
+    }
+  ],
+  "validation_date": "2026-11-02",
+  "syntax_checked": 33,
+  "scientific_diagnostics_match_bundled_references": true,
+  "figure_inputs_unchanged_after_build": true,
+  "format_checks": [
+    {
+      "figure": "Fig1",
+      "pdf_pages": 1,
+      "png_pixels": [
+        4159,
+        3110
+      ],
+      "reference_pixels_identical": true,
+      "reference_mean_absolute_rgb_difference": 0.0,
+      "reference_file": "work/masoud-revision-2026-11-02/figures_core/Fig1.png"
+    },
+    {
+      "figure": "Fig2",
+      "pdf_pages": 1,
+      "png_pixels": [
+        8816,
+        6969
+      ],
+      "reference_pixels_identical": true,
+      "reference_mean_absolute_rgb_difference": 0.0,
+      "reference_file": "work/masoud-revision-2026-11-02/figures/rendered/Fig2.png"
+    },
+    {
+      "figure": "ED_Fig1",
+      "pdf_pages": 1,
+      "png_pixels": [
+        3328,
+        3284
+      ],
+      "reference_pixels_identical": true,
+      "reference_mean_absolute_rgb_difference": 0.0,
+      "reference_file": "work/submission-revision/figures/figures/ed2_events.png"
+    },
+    {
+      "figure": "Fig6",
+      "pdf_pages": 1,
+      "png_pixels": [
+        4368,
+        3588
+      ],
+      "reference_pixels_identical": true,
+      "reference_mean_absolute_rgb_difference": 0.0,
+      "reference_file": "work/masoud-revision-2026-11-02/figures/rendered/Fig6.png"
+    },
+    {
+      "figure": "Fig3",
+      "pdf_pages": 1,
+      "png_pixels": [
+        8147,
+        7165
+      ],
+      "reference_pixels_identical": true,
+      "reference_mean_absolute_rgb_difference": 0.0,
+      "reference_file": "work/masoud-revision-2026-11-02/figures/rendered/Fig3.png"
+    },
+    {
+      "figure": "Fig4",
+      "pdf_pages": 1,
+      "png_pixels": [
+        4191,
+        4507
+      ],
+      "reference_pixels_identical": true,
+      "reference_mean_absolute_rgb_difference": 0.0,
+      "reference_file": "work/masoud-revision-2026-11-02/figures_core/Fig4.png"
+    },
+    {
+      "figure": "ED_Fig2",
+      "pdf_pages": 1,
+      "png_pixels": [
+        4197,
+        2913
+      ],
+      "reference_pixels_identical": true,
+      "reference_mean_absolute_rgb_difference": 0.0,
+      "reference_file": "work/submission-revision/figures/figures/ed3_robustness.png"
+    },
+    {
+      "figure": "ED_Fig4",
+      "pdf_pages": 1,
+      "png_pixels": [
+        8221,
+        5956
+      ],
+      "reference_pixels_identical": true,
+      "reference_mean_absolute_rgb_difference": 0.0,
+      "reference_file": "work/masoud-revision-2026-11-02/figures/rendered/ED_Fig4.png"
+    },
+    {
+      "figure": "ED_Fig3",
+      "pdf_pages": 1,
+      "png_pixels": [
+        4119,
+        1738
+      ],
+      "reference_pixels_identical": true,
+      "reference_mean_absolute_rgb_difference": 0.0,
+      "reference_file": "work/submission-revision/figures/figures/ed1_nulls.png"
+    }
+  ],
+  "limitations": [
+    "Full model refits, permutations and upstream downloads were not rerun.",
+    "External complete model-reproduction inputs are not distributed.",
+    "Reproduced PDF/SVG bytes may differ due to metadata timestamps and generated element IDs."
+  ]
+}

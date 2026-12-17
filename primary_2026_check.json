@@ -1,0 +1,23 @@
+{
+  "status": "descriptive only; n=2, below the three-event minimum",
+  "risk_units": 132167,
+  "excluded_provisional_case": "A11",
+  "events": [
+    {
+      "event_id": "A1_LangtangLirung",
+      "rgi_id": "RGI2000-v7.0-G-15-05732",
+      "o2region": "15-01",
+      "percentile_B0": 74.21326692325107,
+      "percentile_B2": 99.56984378537469,
+      "percentile_FULL": 99.6604029884537
+    },
+    {
+      "event_id": "A3_Suldenferner",
+      "rgi_id": "RGI2000-v7.0-G-11-02917",
+      "o2region": "11-01",
+      "percentile_B0": 15.304948216340621,
+      "percentile_B2": 96.49021864211737,
+      "percentile_FULL": 96.31760644418873
+    }
+  ]
+}

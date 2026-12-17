@@ -1,0 +1,47 @@
+{
+  "python": "3.12.7",
+  "syntax_checked": 24,
+  "source_records_verified": 27,
+  "fit_or_permutation_runs": 0,
+  "safe_modules_imported": [
+    "model_wp6",
+    "wp6_perm",
+    "wp6_run",
+    "model_v2",
+    "run_v2",
+    "run_v2_supp",
+    "eval_2026",
+    "map_events_2026",
+    "noid_prior_2026",
+    "compute_h1_cold",
+    "stats_core"
+  ],
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "study_units": 132364,
+  "counts": {
+    "W1": {
+      "risk": 132235,
+      "events": 19
+    },
+    "W2": {
+      "risk": 132216,
+      "events": 7
+    },
+    "W3": {
+      "risk": 132209,
+      "events": 14
+    },
+    "TE": {
+      "risk": 132195,
+      "events": 28
+    }
+  },
+  "frozen_G": {
+    "B1_vs_B0": 0.9697370864589879,
+    "B2_vs_B0": 1.2882513223948442,
+    "FULL_vs_B2": 0.07639721740145115
+  },
+  "data_hashes_verified": 25,
+  "missing_inputs": []
+}

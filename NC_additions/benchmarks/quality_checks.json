@@ -1,0 +1,21 @@
+{
+  "script_hash_matches_analysis_and_figure_provenance": true,
+  "png_dimensions": [
+    8736,
+    5580
+  ],
+  "png_dpi": [
+    1199.9976,
+    1199.9976
+  ],
+  "pdf_render_visual_check": "Reviewed 180 dpi Poppler render: titles, legend, labels, intervals, count column and footer visible; no collisions or clipping.",
+  "composite_ties": "Integer strict-lower counts are summed before division by 2*N_r, preserving mathematical equal-weight ties.",
+  "figures_created": [
+    "Fig7.pdf",
+    "Fig7.svg",
+    "Fig7.png"
+  ],
+  "original_manuscript_and_original_figures_modified": false,
+  "independent_audit": "An independent recomputation reproduced all 28 method/budget combinations and paired event counts with NumPy searchsorted + lexsort, matching all results. After exact composite tie arithmetic correction, all 132195 composite scores, ranks and strict-lower percentiles matched exactly (zero differences).",
+  "tie_fix_transparency_record": "audit/composite_tie_fix_record.json"
+}

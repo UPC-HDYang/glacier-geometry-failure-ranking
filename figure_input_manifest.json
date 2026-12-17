@@ -1,0 +1,417 @@
+[
+  {
+    "file": "figure_sources/core/data/events_2026_candidates.csv",
+    "bytes": 2730,
+    "sha256": "a518c3e6e98c83cd4abf29e8a3e5ea99a261a5644121279dbcb7ba981b326410"
+  },
+  {
+    "file": "figure_sources/core/data/events_2026_mapped.csv",
+    "bytes": 3453,
+    "sha256": "f86fabdbbff9fa0a7422ef05f9597057d2acf244566e05120d79a214228eec5c"
+  },
+  {
+    "file": "figure_sources/core/data/events_2026_raw_candidates_detail.csv",
+    "bytes": 16276,
+    "sha256": "4152c9c5da9b303ee4b8d2be39428e80cbc34a7917289f2b42a1230dd882b516"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02818.tif",
+    "bytes": 4191,
+    "sha256": "47f15b617d4fa6b6a7b462c12a0ea835e719f57c087056e0a34eac1eb6367feb"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02819.tif",
+    "bytes": 8085,
+    "sha256": "d8cbc4bd7ffdb6968ccd3f0d2e0924e94922b4513d65f9953c864887fa4ed237"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02821.tif",
+    "bytes": 10012,
+    "sha256": "9d4255c1e0c4fdd567a0de476a399416a29adb479cf6323ee08b2602f82fae71"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02822.tif",
+    "bytes": 2946,
+    "sha256": "278a96fb45560c70db94a4a346709924cb620f471c7f5b04f4fb4c57cd7044f6"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02823.tif",
+    "bytes": 13150,
+    "sha256": "93431abc38ecfea9a322041f180adc2ea14e9a6e1da186825d7d1e5bea6b03ba"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02824.tif",
+    "bytes": 14015,
+    "sha256": "97d38ec5d634ed3fe2f2b688289b1529193b8023b707994bb1927be1ad986f7b"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02825.tif",
+    "bytes": 13458,
+    "sha256": "5281f7abff75888be02d0b0dc89f1ec665c304d2ece20f7753751d842c1753e2"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02826.tif",
+    "bytes": 10155,
+    "sha256": "ce165bc477ef170ca79470ce8f5de5e6ec629f697f19fb40f60ec3024b43cfd9"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02827.tif",
+    "bytes": 9709,
+    "sha256": "a9195942367c9d42e9ac25afef95607043fbb02e7aa879c4e3d7f8ef8fdb2dc6"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02830.tif",
+    "bytes": 10773,
+    "sha256": "52637aee2c4f166a2808a67bb65cfbf25f397734ffee586388d9a7ea07e493fd"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02917.tif",
+    "bytes": 24629,
+    "sha256": "29390bbcb1bbfbe924116011eaf57c955e82ec2fee2898e80561f6f13bc01132"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02918.tif",
+    "bytes": 9900,
+    "sha256": "73b1c35f70521f2b85c19c03a5077c2033fefdde07462d5ab7b7f732b68f33fe"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18521.tif",
+    "bytes": 9363,
+    "sha256": "8e871f7d5a7ffd1fb2131823051accbf38f8718809eb18c5632c3f5826d5d4f2"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18523.tif",
+    "bytes": 31626,
+    "sha256": "43d37fca7f8eeb95316b6f93aef9d64a23127f67c5cc90501a258b3bd2e007ba"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18548.tif",
+    "bytes": 91744,
+    "sha256": "e94a40c4b8faed31d7c29094bc2d156abd054eb05b4904fef104a994e6d806df"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18580.tif",
+    "bytes": 8993,
+    "sha256": "787463adabe5109b30f3dd8527ea1f89ec7f49b2a8ad6e1d969aa56eeb8188fa"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18582.tif",
+    "bytes": 13686,
+    "sha256": "2f55bc590d3cd7afa75e9012bc33f3a963887470ab8d4f1c87526fdcbc03f458"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18584.tif",
+    "bytes": 8770,
+    "sha256": "bc5b6a37bf0b38c67f8deb5121055829caabc8104dd1aa194999fa59623c64a8"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18588.tif",
+    "bytes": 24377,
+    "sha256": "13178ed7b347367f18464540a7a7859c0ded78756d6999c6097a9111c394b2d3"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18589.tif",
+    "bytes": 15127,
+    "sha256": "49b5a9fd974b7cd0b4692c9af52c6f6526a6f2c89c0c3336b0ec945065fb481f"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18590.tif",
+    "bytes": 10577,
+    "sha256": "08b4700f4d6658644c500ec9c6de6a30444f73787e090fa89f0af6f0aa741bef"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18591.tif",
+    "bytes": 9734,
+    "sha256": "c27e21eed7644ce485892382a26d7df3e11c550d8b09f83a0e8ef68685c0d069"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-15-05730.tif",
+    "bytes": 2770,
+    "sha256": "7928921d160b58c58867dd70af8c6e988017be0b0bd6ec3aafc7e84a3380e304"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-15-05731.tif",
+    "bytes": 2790,
+    "sha256": "20a4dc938210d4d8f4c489be3a991c5f27563461ddfed175721c4e10b3fbcfd1"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-15-05732.tif",
+    "bytes": 22358,
+    "sha256": "a3eb74a01903f22764f01afdb719112d7860b3a8f818a5a9dd627a724fc9e9a8"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-15-05733.tif",
+    "bytes": 2873,
+    "sha256": "52fee6862a68296e602783bf91ea54ee8f945388389d2ec8f80ecaeeeb7537e3"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-15-05739.tif",
+    "bytes": 12599,
+    "sha256": "b0a5f261a34b2aadc920ac3b10c2d8f2d001183464fc4dcac33031da1b2d99f7"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01655.tif",
+    "bytes": 5744,
+    "sha256": "494be63a3795c142ca4fff3baecf8d04180c579d240aecc7455947e2d7298f11"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01683.tif",
+    "bytes": 10184,
+    "sha256": "d05cd10f412855d55011a33f4d54de74fac5b3cd66896a17dfe5f1d9847ba138"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01684.tif",
+    "bytes": 3816,
+    "sha256": "ea7a4c0e81f1d4bd50c0267ce37ac08ac1c203c915f2cdc8842e5455b337aa8c"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01685.tif",
+    "bytes": 4733,
+    "sha256": "9a8ff016cb110ccd505c3bb2e86aea613c27777575e8427f02ea265d6196393e"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01686.tif",
+    "bytes": 10159,
+    "sha256": "cd37787e4b739dc777381a215f8ed03ec0165fd0b348bef4c2bcddcb3496b4fb"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01689.tif",
+    "bytes": 5797,
+    "sha256": "8afe30a4fe1eec65f31f6397154bdbd9792b75b514643835250eeff114824604"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01690.tif",
+    "bytes": 16406,
+    "sha256": "2d6033fc2dfda6952d023b751abb0f610545c0a98390b52d787762a6cb2b625d"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01691.tif",
+    "bytes": 3283,
+    "sha256": "e1c0a04daf4aa644207c1ca305cddd6bcc3079cd3276bd079cfa68387775d26c"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01692.tif",
+    "bytes": 19713,
+    "sha256": "3efff13d53267cb7589803c01bcc24fec362c906aae1d5a8aea3bdcfd4581cd7"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01693.tif",
+    "bytes": 3204,
+    "sha256": "6344dbbbfe18ac99e9be98bae4752fc88bc6c7ce6affbf923482a85b6896959d"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01694.tif",
+    "bytes": 13629,
+    "sha256": "fbb6f975b8cbc382f115d1fd960aaf86e0c1be572f55b2c8aa927f68235420dc"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01695.tif",
+    "bytes": 4478,
+    "sha256": "1107906c8193562b4080e8a4cde0e483b01bbe3eaa30a64cb9bb12667611467a"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01696.tif",
+    "bytes": 4438,
+    "sha256": "081b0dfa7905ea216b3cd5dd1ed62d312ace0d3f82ba9b549d70c97e23fcce3f"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01697.tif",
+    "bytes": 3538,
+    "sha256": "f908f22b630757af2fb7da7a2bd3d1272acbd1e2e9a7076677d4c1fb03f9a819"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01698.tif",
+    "bytes": 4047,
+    "sha256": "73108f046520de9c17e16fec54ed00cb0351eb81f0e99ef2448ae62d4f794789"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01699.tif",
+    "bytes": 12569,
+    "sha256": "172241ec3208aef1c0dbb2eceb9436d9a6a629acb5113a354c921cc76e983fca"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01700.tif",
+    "bytes": 4799,
+    "sha256": "0fe85511f907b6a276b7598d34a84cf2d9e502106adaa675d85130e8b54783b1"
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01701.tif",
+    "bytes": 13425,
+    "sha256": "c74634da3c7bdc219fc22b621ca3f2ddd220848850fa4c2163093b0984af2224"
+  },
+  {
+    "file": "figure_sources/core/data/main.json",
+    "bytes": 3126,
+    "sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8"
+  },
+  {
+    "file": "figure_sources/core/data/ne_110m_land.geojson",
+    "bytes": 138160,
+    "sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+  },
+  {
+    "file": "figure_sources/core/data/prior_spatial_provenance.json",
+    "bytes": 112804,
+    "sha256": "587f65e34b4e6b86286e1335c651a1a20904e3ce4154f8d601a3d4fe9e31b8b1"
+  },
+  {
+    "file": "figure_sources/core/data/prospective_2026.json",
+    "bytes": 4576,
+    "sha256": "328dc0397b407d756f8f25eb42f3b5dee974a31f6a7086db759026f72f06606f"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A11_MuztaghAta2.tif",
+    "bytes": 619232,
+    "sha256": "b6cffe4db242f2e15b006668660899dd7a6eea94fe3272ea0c42d863f7f5cba8"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A11_MuztaghAta2_item.json",
+    "bytes": 33584,
+    "sha256": "4472f37b59bea5e5e18a3d03167a1ba5fbc95077e7377dac2eb7663ceab52666"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A11_MuztaghAta2_metadata.json",
+    "bytes": 1221,
+    "sha256": "ce8b78a219745f89351c38b1c73a4223707ad9fc27a74e0dbd2977bb14345434"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A1_LangtangLirung.tif",
+    "bytes": 838963,
+    "sha256": "d13d7d506f25369d66778e9eb5d17fff2d50a696a75bb23769de6b4cf7bbd4e2"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A1_LangtangLirung_item.json",
+    "bytes": 33651,
+    "sha256": "5b245f7daa07772aea9d22273e42fc872f755c62f89796d0572dfe36f88b664c"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A1_LangtangLirung_metadata.json",
+    "bytes": 1204,
+    "sha256": "9e66892a6a0029d901145ddabb28c7712d2e67b352235d0e576a499c9a2ed81e"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A3_Suldenferner.tif",
+    "bytes": 721600,
+    "sha256": "dbf9a59d1b2e5d0d0b408658bb0ef06b99bb2f436cf0095e5a5caaef9b5590b6"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A3_Suldenferner_item.json",
+    "bytes": 33619,
+    "sha256": "1cd6a9e1a4936f3250c9bc73bf0718359fa2b944e028980c36bbf25197ab891a"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A3_Suldenferner_metadata.json",
+    "bytes": 1203,
+    "sha256": "99ebc46d2980e4ef9bdd72616161e4d1a7ce8b969a9a33011d4de9e0b90d7c52"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A9_Humantay.tif",
+    "bytes": 704553,
+    "sha256": "019a0175640797cf8c5e2bce065779303d263778e8bca04b1a170d907cd547e5"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A9_Humantay_item.json",
+    "bytes": 33615,
+    "sha256": "415b69420ffb5c2839985fa371b96f246e7c3efb3bfa0fb94e3410afb5037149"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A9_Humantay_metadata.json",
+    "bytes": 1203,
+    "sha256": "654cdd59389ec1a0989377e88a0ba08ac28f6ab48d1b83b6c40ed968eecc5f0e"
+  },
+  {
+    "file": "figure_sources/core/data/satellite/metadata.json",
+    "bytes": 5211,
+    "sha256": "102d593179bf60e51101c273b2052ab10c9867ebb8d0911ce6a435f6b968200c"
+  },
+  {
+    "file": "figure_sources/core/data/summary_v2.json",
+    "bytes": 789,
+    "sha256": "6fba4d7fbd900e8ef7bf8608b96d39cc6a3532d68fe058807734f1fa0a282970"
+  },
+  {
+    "file": "figure_sources/core/data/units_v2.csv.gz",
+    "bytes": 3531142,
+    "sha256": "b9981d0717f88fc05b08e81599fd6e4c6dbbb2272c3f91f999f0e390c277dab8"
+  },
+  {
+    "file": "figure_sources/retained/data/main.json",
+    "bytes": 3126,
+    "sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8"
+  },
+  {
+    "file": "figure_sources/retained/data/null_diagnostics.json",
+    "bytes": 6795,
+    "sha256": "62ba12e94d617272681bd9c17a2ca52ba7ee0632c175efe8e7ea8596aa91efae"
+  },
+  {
+    "file": "figure_sources/retained/data/sensitivity.json",
+    "bytes": 6855,
+    "sha256": "0926f0ed4d72e853eb511a9f28d6f7746894267a07ef975925acfd66466e72bc"
+  },
+  {
+    "file": "figure_sources/retained/data/supp_v24.json",
+    "bytes": 6165,
+    "sha256": "e39c85a97137b4ff67685cc1439d1b13d60e85767b61c94986c13fd6bfb9679c"
+  },
+  {
+    "file": "figure_sources/retained/data/test_events_v2.csv",
+    "bytes": 4275,
+    "sha256": "10925b31da6882e55f4566dbc8d70ee1104d37e594f2d8d92efc02e4d8d056d5"
+  },
+  {
+    "file": "figure_sources/statistics/data/bootstrap.json",
+    "bytes": 4920,
+    "sha256": "e349a61e30e16dfd32fa0aff88a16427ed0784db7b504285b10de85c4dcf10ce"
+  },
+  {
+    "file": "figure_sources/statistics/data/frozen_evaluation.csv.gz",
+    "bytes": 7339540,
+    "sha256": "346d4465923d3d50527bf9001e53c1b80454870f6a07c7a22f6b15899040a4d8"
+  },
+  {
+    "file": "figure_sources/statistics/data/geometry_evaluation.csv.gz",
+    "bytes": 4370534,
+    "sha256": "35e916c14e74c89531e6b16956def75c8d7f645dcba0be8ab5b8c549e9b53b39"
+  },
+  {
+    "file": "figure_sources/statistics/data/geometry_event_percentiles.csv",
+    "bytes": 2925,
+    "sha256": "889493e5116e59f21830b8bcb75c19c42217703ccbfeaf36ee2a98e19811da38"
+  },
+  {
+    "file": "figure_sources/statistics/data/groups.json",
+    "bytes": 3575,
+    "sha256": "199e77d9c4361bfaefd8c4474ffdef2976a0b7f98d63d13bb0b1e8d43ccf02f3"
+  },
+  {
+    "file": "figure_sources/statistics/data/loo.json",
+    "bytes": 3790,
+    "sha256": "215deae89521f1aab5583ebdbb94109c621540d8184e62873a0b48a66f3b9945"
+  },
+  {
+    "file": "figure_sources/statistics/data/main.json",
+    "bytes": 3126,
+    "sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8"
+  },
+  {
+    "file": "figure_sources/statistics/data/noib.json",
+    "bytes": 1561,
+    "sha256": "186ee4f847682d9320076919dc84a3168991f8c5a01c52215ab9a43a1a197fa8"
+  },
+  {
+    "file": "figure_sources/statistics/data/spatial.json",
+    "bytes": 3191,
+    "sha256": "18f7647998ce6c95feaf109d055a6ebe5c835f5a0f7148a5cd7ef422ea7f839e"
+  },
+  {
+    "file": "figure_sources/statistics/data/supp_v24.json",
+    "bytes": 6165,
+    "sha256": "e39c85a97137b4ff67685cc1439d1b13d60e85767b61c94986c13fd6bfb9679c"
+  },
+  {
+    "file": "figure_sources/statistics/data/test_events_v2.csv",
+    "bytes": 4275,
+    "sha256": "10925b31da6882e55f4566dbc8d70ee1104d37e594f2d8d92efc02e4d8d056d5"
+  }
+]

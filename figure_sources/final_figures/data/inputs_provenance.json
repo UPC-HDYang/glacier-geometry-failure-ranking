@@ -1,0 +1,30 @@
+{
+ "units": {
+  "path": "<home>/glacier/WP6/units.csv",
+  "sha256": "58e630fd1be262d92e75659fabf3ce0e8f094908ddffc2ef7548a5dc823dd5fb"
+ },
+ "pop": {
+  "path": "<home>/glacier/WP6/cov/climate_pop_dhdt.csv",
+  "sha256": "a6e612c513b39066972066834e1e9f49d9dddb1597b69007d92be6e02b70a4cd"
+ },
+ "labels": {
+  "path": "<home>/glacier/WP7/catalog_v2/labels_v2.csv",
+  "sha256": "791a0dbbbcb9e77c2e688deec201d34126221f9a651a336f91c8471806c043fa"
+ },
+ "frozen": {
+  "path": "<home>/glacier/WP7/prospective/pred_frozen_v2.csv",
+  "sha256": "450e67f5aa2db871f0fde396a285ce9e99df67d110b21f1e7d8ce03d0c8fdaa8"
+ },
+ "mapped_2026": {
+  "path": "<home>/glacier/WP7/prospective/events_2026_mapped.csv",
+  "sha256": "f86fabdbbff9fa0a7422ef05f9597057d2acf244566e05120d79a214228eec5c"
+ },
+ "prospective_2026": {
+  "path": "<home>/glacier/WP7/results_v2/prospective_2026.json",
+  "sha256": "328dc0397b407d756f8f25eb42f3b5dee974a31f6a7086db759026f72f06606f"
+ },
+ "heldout_events": {
+  "path": "<home>/Desktop/glacier_NC_revision_2026-11-03 2/Supplementary_Software/NC_additions/regional_validation/test_event_predictions.csv",
+  "sha256": "95b7f3c0bfe118590ee846cde0cae4240e55d2f287b4bfddba8006d6433ad1fc"
+ }
+}

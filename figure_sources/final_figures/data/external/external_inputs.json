@@ -1,0 +1,185 @@
+{
+ "accessed_utc": "2026-11-18T14:15Z",
+ "dem": {
+  "A1_LangtangLirung": {
+   "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_E085_00_DEM/Copernicus_DSM_COG_10_N28_00_E085_00_DEM.tif",
+   "bbox_lonlat": [
+    85.4,
+    28.2,
+    85.66,
+    28.36
+   ],
+   "shape": [
+    576,
+    936
+   ],
+   "min_m": 2012.7657470703125,
+   "max_m": 7216.1572265625,
+   "file": "data/external/dem_A1_LangtangLirung.tif",
+   "sha256": "881ef5924be32db24b4a81dba8c58ed669205aefa14e7d0e99a67721ce2e7def"
+  },
+  "A3_Suldenferner": {
+   "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E010_00_DEM/Copernicus_DSM_COG_10_N46_00_E010_00_DEM.tif",
+   "bbox_lonlat": [
+    10.48,
+    46.4,
+    10.7,
+    46.54
+   ],
+   "shape": [
+    504,
+    792
+   ],
+   "min_m": 1534.971923828125,
+   "max_m": 3874.04736328125,
+   "file": "data/external/dem_A3_Suldenferner.tif",
+   "sha256": "441fb8ae28222460e93ed381b18576eaf2aabbf60b0a04e52fbd26fab264426d"
+  },
+  "A11_MuztaghAta2": {
+   "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N38_00_E075_00_DEM/Copernicus_DSM_COG_10_N38_00_E075_00_DEM.tif",
+   "bbox_lonlat": [
+    74.95,
+    38.17,
+    75.25,
+    38.36
+   ],
+   "shape": [
+    684,
+    900
+   ],
+   "min_m": 3790.693115234375,
+   "max_m": 7484.4580078125,
+   "file": "data/external/dem_A11_MuztaghAta2.tif",
+   "sha256": "fbee0b0d61639cba53c11cd773ff8c99ae613be54dd4de891b9dd99d9e289b27"
+  },
+  "A9_Humantay": {
+   "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S14_00_W073_00_DEM/Copernicus_DSM_COG_10_S14_00_W073_00_DEM.tif",
+   "bbox_lonlat": [
+    -72.66,
+    -13.37,
+    -72.51,
+    -13.26
+   ],
+   "shape": [
+    396,
+    540
+   ],
+   "min_m": 2265.618408203125,
+   "max_m": 6225.69287109375,
+   "file": "data/external/dem_A9_Humantay.tif",
+   "sha256": "34fb58023d8cebd839f919d4ff873dc60f96b914cc5df803fd09aebc18f21406"
+  }
+ },
+ "rgi7": {
+  "A1_LangtangLirung": {
+   "service": "https://www.glims.org/geoserver/ows",
+   "layer": "GLIMS:RGI2000-v7.0-G-15_south_asia_east_epsg3857",
+   "bbox_lonlat": [
+    85.4,
+    28.2,
+    85.66,
+    28.36
+   ],
+   "n_outlines": 79,
+   "file": "data/external/rgi7_A1_LangtangLirung.geojson",
+   "sha256": "522d3b99a14dcb1c701a4c55a4e5f9c3b53346eb49a860e128d0576ec410b2c3",
+   "licence": "CC BY 4.0 (RGI 7.0 Consortium)"
+  },
+  "A3_Suldenferner": {
+   "service": "https://www.glims.org/geoserver/ows",
+   "layer": "GLIMS:RGI2000-v7.0-G-11_central_europe_epsg3857",
+   "bbox_lonlat": [
+    10.48,
+    46.4,
+    10.7,
+    46.54
+   ],
+   "n_outlines": 78,
+   "file": "data/external/rgi7_A3_Suldenferner.geojson",
+   "sha256": "d162d54cb7b6e922ab8afc637308bbc361b08a59377720be017cbfdeec1641e1",
+   "licence": "CC BY 4.0 (RGI 7.0 Consortium)"
+  },
+  "A11_MuztaghAta2": {
+   "service": "https://www.glims.org/geoserver/ows",
+   "layer": "GLIMS:RGI2000-v7.0-G-13_central_asia_epsg3857",
+   "bbox_lonlat": [
+    74.95,
+    38.17,
+    75.25,
+    38.36
+   ],
+   "n_outlines": 90,
+   "file": "data/external/rgi7_A11_MuztaghAta2.geojson",
+   "sha256": "bb3e1ea1dd6fcbb4b86f4791ffc2c83c408df2b5bdc7ca2f416904d644e59952",
+   "licence": "CC BY 4.0 (RGI 7.0 Consortium)"
+  },
+  "A9_Humantay": {
+   "service": "https://www.glims.org/geoserver/ows",
+   "layer": "GLIMS:RGI2000-v7.0-G-16_low_latitudes_epsg3857",
+   "bbox_lonlat": [
+    -72.66,
+    -13.37,
+    -72.51,
+    -13.26
+   ],
+   "n_outlines": 61,
+   "file": "data/external/rgi7_A9_Humantay.geojson",
+   "sha256": "f5b1d2d23332f30be60f16a293bb3d9388b97f8e304eb4c6a6eff2d86b4c6a9d",
+   "licence": "CC BY 4.0 (RGI 7.0 Consortium)"
+  }
+ },
+ "natural_earth": {
+  "GRAY_50M_SR_W": {
+   "source": "https://naciscdn.org/naturalearth/50m/raster/GRAY_50M_SR_W.zip",
+   "file": "data/external/ne_gray_50m_sr_w_75N_60S.png",
+   "extent_lonlat": [
+    -180,
+    180,
+    -60,
+    75
+   ],
+   "shape": [
+    4050,
+    10800
+   ],
+   "sha256": "14ae407419f27eff5903298ec47f5c570ae1530da0a8b38be7393bf91882a656",
+   "licence": "public domain (Natural Earth)"
+  },
+  "ne_50m_land": {
+   "source": "https://naciscdn.org/naturalearth/50m/physical/ne_50m_land.zip",
+   "dir": "data/external/ne_50m_land",
+   "licence": "public domain (Natural Earth)",
+   "sha256": {
+    "ne_50m_land.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "ne_50m_land.dbf": "d082add78c82e01b9bf422df3143ad6fbe43ca1bcb798d12a334f9e001b67bc0",
+    "ne_50m_land.prj": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+    "ne_50m_land.shp": "140d1419f7ace66bf0ea8ceb068cab544d413170f4e8c48e0a11bde6c978b319",
+    "ne_50m_land.shx": "c1b93ee40fe83d6322197251517c141c2c91970915ac61d7bf7a4821fc2a68d7"
+   }
+  },
+  "ne_50m_coastline": {
+   "source": "https://naciscdn.org/naturalearth/50m/physical/ne_50m_coastline.zip",
+   "dir": "data/external/ne_50m_coastline",
+   "licence": "public domain (Natural Earth)",
+   "sha256": {
+    "ne_50m_coastline.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "ne_50m_coastline.dbf": "f100fa5a99786c63ec9eb2cd430e389bc6235b8e26d2712d33f9bfd6cb6aadfc",
+    "ne_50m_coastline.prj": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+    "ne_50m_coastline.shp": "797d675af9613f80b51ab6049fa32e589974d7a97c6497ca56772965f179ed26",
+    "ne_50m_coastline.shx": "0ff1792f2d16b58246d074215edd9d12fa280880ecaad61a91b9382fee854065"
+   }
+  },
+  "ne_50m_lakes": {
+   "source": "https://naciscdn.org/naturalearth/50m/physical/ne_50m_lakes.zip",
+   "dir": "data/external/ne_50m_lakes",
+   "licence": "public domain (Natural Earth)",
+   "sha256": {
+    "ne_50m_lakes.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "ne_50m_lakes.dbf": "9c70f3ef0f7175f97ab4a8bc4d249449e95936b1eb75efb5db893c66c80dcdb7",
+    "ne_50m_lakes.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "ne_50m_lakes.shp": "0b94256e53f0a252dde49b9c57a7a1461454ac6e248c1fd02874d826dc469254",
+    "ne_50m_lakes.shx": "8f90881410c4c26d36a976d9663f24e37965a05d34e26f1bf1cb8d609855e7b0"
+   }
+  }
+ }
+}

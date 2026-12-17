@@ -1,0 +1,150 @@
+{
+ "benchmark_capture_summary.csv": {
+  "byte_identical_copy_of": "Supplementary_Software/NC_additions/benchmarks/results/capture_summary.csv",
+  "sha256": "e3702c41f7266b8a7bc4989fd751a86297f893abb2b4808ef01fa06d339bd796"
+ },
+ "benchmark_paired_differences.csv": {
+  "byte_identical_copy_of": "Supplementary_Software/NC_additions/benchmarks/results/paired_capture_differences.csv",
+  "sha256": "cf368637abaf16ac5901c64594bc3fdc0c211fd1ddabfb17d95fef238f96133a"
+ },
+ "bootstrap.json": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/statistics/data/bootstrap.json",
+  "sha256": "e349a61e30e16dfd32fa0aff88a16427ed0784db7b504285b10de85c4dcf10ce"
+ },
+ "bootstrap_ladder.json": {
+  "produced_by": "analysis/bootstrap_ladder.py (200 replicates; 600 s with 9 processes)",
+  "sha256": "8bbed96ccf099ec331430ed1d7411e22e3d3200a739c392f20e2f5c7d711e934"
+ },
+ "descriptive_figrev.json": {
+  "produced_by": "analysis/descriptive_figrev.py analyse",
+  "sha256": "d4d43cfefcf1dd216e6c01bd1c11429495af2a730d6764a849e100ce925f9207"
+ },
+ "evaluation_event_geometry_percentiles.csv": {
+  "produced_by": "analysis/descriptive_figrev.py analyse",
+  "sha256": "eb7f8a79c8b7f6c333861e7fd3378c917d16e20b8fffa9f1f51a6798ab488654"
+ },
+ "evaluation_geometry_background.csv.gz": {
+  "produced_by": "analysis/descriptive_figrev.py analyse",
+  "sha256": "21a68625374fca6d17491b5f1ccc9717e6eee59d401370b84f51f49694559f55"
+ },
+ "event_inventory.csv": {
+  "produced_by": "analysis/descriptive_figrev.py analyse",
+  "sha256": "d6c7fc7d638346262b3f7daf466a32d4ffe9bfd868d38b130566806f1906e48f"
+ },
+ "events_2026_mapped.csv": {
+  "same_table_as": "Supplementary_Software/figure_sources/core/data/events_2026_mapped.csv",
+  "note": "identical values; re-serialized with pandas",
+  "sha256": "f86fabdbbff9fa0a7422ef05f9597057d2acf244566e05120d79a214228eec5c"
+ },
+ "figrev_glaciers.csv.gz": {
+  "produced_by": "analysis/descriptive_figrev.py prepare (132,364 study glaciers: corrected first-event labels, RGI attributes, log population)",
+  "sha256": "aa4f732d8176f928d85fe73e25eaae862df3e37a5df22a3b559a52cc23e5a6f8"
+ },
+ "frozen_predictions.csv.gz": {
+  "same_table_as": "Supplementary_Software/figure_sources/statistics/data/frozen_evaluation.csv.gz",
+  "note": "identical values; re-serialized with pandas",
+  "sha256": "cfc450011aee48c77c2fa7f7eb5d0de13986e74793b594f284fda9a61e5aca36"
+ },
+ "geometry_size_trends.csv": {
+  "produced_by": "analysis/descriptive_figrev.py analyse",
+  "sha256": "b6f154b8ccb247c1d33c6f60f2febff1af1d476369281e6038c8ecda3bdc7a0b"
+ },
+ "groups.json": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/statistics/data/groups.json",
+  "sha256": "199e77d9c4361bfaefd8c4474ffdef2976a0b7f98d63d13bb0b1e8d43ccf02f3"
+ },
+ "heldout_event_predictions.csv": {
+  "same_table_as": "Supplementary_Software/NC_additions/regional_validation/test_event_predictions.csv",
+  "note": "identical values; re-serialized with pandas",
+  "sha256": "110f50fbb0e769d94f57ea9f2a12453c88baf036910689bd207c7a44c602e268"
+ },
+ "inputs_provenance.json": {
+  "produced_by": "analysis/descriptive_figrev.py prepare (research-path checksums of the prepare inputs)",
+  "sha256": "0e5d8ae8337d1ce415a4ff983445932f9f336c03701a2b204e9753ab4297c1fc"
+ },
+ "loo.json": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/statistics/data/loo.json",
+  "sha256": "215deae89521f1aab5583ebdbb94109c621540d8184e62873a0b48a66f3b9945"
+ },
+ "main.json": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/statistics/data/main.json",
+  "sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8"
+ },
+ "ne_110m_land.geojson": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/core/data/ne_110m_land.geojson",
+  "sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+ },
+ "noib.json": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/statistics/data/noib.json",
+  "sha256": "186ee4f847682d9320076919dc84a3168991f8c5a01c52215ab9a43a1a197fa8"
+ },
+ "null_diagnostics.json": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/retained/data/null_diagnostics.json",
+  "sha256": "62ba12e94d617272681bd9c17a2ca52ba7ee0632c175efe8e7ea8596aa91efae"
+ },
+ "prospective_2026.json": {
+  "same_content_as": "Supplementary_Software/figure_sources/core/data/prospective_2026.json",
+  "note": "re-serialized JSON",
+  "sha256": "328dc0397b407d756f8f25eb42f3b5dee974a31f6a7086db759026f72f06606f"
+ },
+ "rate_classes.csv": {
+  "produced_by": "analysis/descriptive_figrev.py analyse",
+  "sha256": "0051fbdc1a0a6be43b6506e5614b67fc1cb0f92e97c1b4f4a72165cc6329b532"
+ },
+ "regional_aggregate.json": {
+  "byte_identical_copy_of": "Supplementary_Software/NC_additions/regional_validation/aggregate.json",
+  "sha256": "4124d6eaf2cdafd834116f680bc9974a0dcc21eda2cef6b587a2b216476db529"
+ },
+ "regional_summary.csv": {
+  "byte_identical_copy_of": "Supplementary_Software/NC_additions/regional_validation/regional_summary.csv",
+  "sha256": "36e414b2b370bcd9ccd40955de2f5058906620c32cb647b9e3296ba43a2caa91"
+ },
+ "reliability_deciles.csv": {
+  "produced_by": "analysis/descriptive_figrev.py analyse",
+  "sha256": "d284a9133d3482e9deb07551a9eab69bfaf17284ab67abf70db25eac91c1a0fd"
+ },
+ "sensitivity.json": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/retained/data/sensitivity.json",
+  "sha256": "0926f0ed4d72e853eb511a9f28d6f7746894267a07ef975925acfd66466e72bc"
+ },
+ "spatial.json": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/statistics/data/spatial.json",
+  "sha256": "18f7647998ce6c95feaf109d055a6ebe5c835f5a0f7148a5cd7ef422ea7f839e"
+ },
+ "summary_v2.json": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/core/data/summary_v2.json",
+  "sha256": "6fba4d7fbd900e8ef7bf8608b96d39cc6a3532d68fe058807734f1fa0a282970"
+ },
+ "supp_v24.json": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/statistics/data/supp_v24.json",
+  "sha256": "e39c85a97137b4ff67685cc1439d1b13d60e85767b61c94986c13fd6bfb9679c"
+ },
+ "test_events_v2.csv": {
+  "byte_identical_copy_of": "Supplementary_Software/figure_sources/statistics/data/test_events_v2.csv",
+  "sha256": "10925b31da6882e55f4566dbc8d70ee1104d37e594f2d8d92efc02e4d8d056d5"
+ },
+ "external/": {
+  "produced_by": "prepare_external_inputs.py",
+  "accessed_utc": "2026-11-18T14:15Z",
+  "files": {
+   "data/external/dem_A1_LangtangLirung.tif": "881ef5924be32db24b4a81dba8c58ed669205aefa14e7d0e99a67721ce2e7def",
+   "data/external/dem_A3_Suldenferner.tif": "441fb8ae28222460e93ed381b18576eaf2aabbf60b0a04e52fbd26fab264426d",
+   "data/external/dem_A11_MuztaghAta2.tif": "fbee0b0d61639cba53c11cd773ff8c99ae613be54dd4de891b9dd99d9e289b27",
+   "data/external/dem_A9_Humantay.tif": "34fb58023d8cebd839f919d4ff873dc60f96b914cc5df803fd09aebc18f21406",
+   "data/external/rgi7_A1_LangtangLirung.geojson": "522d3b99a14dcb1c701a4c55a4e5f9c3b53346eb49a860e128d0576ec410b2c3",
+   "data/external/rgi7_A3_Suldenferner.geojson": "d162d54cb7b6e922ab8afc637308bbc361b08a59377720be017cbfdeec1641e1",
+   "data/external/rgi7_A11_MuztaghAta2.geojson": "bb3e1ea1dd6fcbb4b86f4791ffc2c83c408df2b5bdc7ca2f416904d644e59952",
+   "data/external/rgi7_A9_Humantay.geojson": "f5b1d2d23332f30be60f16a293bb3d9388b97f8e304eb4c6a6eff2d86b4c6a9d",
+   "data/external/ne_gray_50m_sr_w_75N_60S.png": "14ae407419f27eff5903298ec47f5c570ae1530da0a8b38be7393bf91882a656"
+  },
+  "licences": {
+   "Copernicus GLO-30": "free and open licence; notice required (see README.txt)",
+   "RGI 7.0": "CC BY 4.0",
+   "Natural Earth": "public domain"
+  }
+ },
+ "fig1a_case.json": {
+  "produced_by": "analysis/extract_fig1a_case.py (stored evaluation-window predictor values of RGI2000-v7.0-G-15-05732)",
+  "sha256": "447268cc57d0734e33702ff1488c2bcf8bb174fc391b8dc565d154f1520dfcca"
+ }
+}

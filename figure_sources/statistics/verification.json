@@ -1,0 +1,82 @@
+[
+  {
+    "figure": "Fig2",
+    "pdf_mm": [
+      186.59,
+      147.53
+    ],
+    "png_pixels": [
+      8816,
+      6969
+    ],
+    "png_dpi": [
+      1199.9976,
+      1199.9976
+    ],
+    "pdf_pages": 1
+  },
+  {
+    "figure": "Fig3",
+    "pdf_mm": [
+      172.48,
+      151.67
+    ],
+    "png_pixels": [
+      8147,
+      7165
+    ],
+    "png_dpi": [
+      1199.9976,
+      1199.9976
+    ],
+    "pdf_pages": 1
+  },
+  {
+    "figure": "Fig6",
+    "pdf_mm": [
+      184.94,
+      151.88
+    ],
+    "png_pixels": [
+      4368,
+      3588
+    ],
+    "png_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "pdf_pages": 1
+  },
+  {
+    "figure": "ED_Fig4",
+    "pdf_mm": [
+      174.02,
+      126.08
+    ],
+    "png_pixels": [
+      8221,
+      5956
+    ],
+    "png_dpi": [
+      1199.9976,
+      1199.9976
+    ],
+    "pdf_pages": 1
+  },
+  {
+    "caption": "Fig2",
+    "words": 192
+  },
+  {
+    "caption": "Fig3",
+    "words": 196
+  },
+  {
+    "caption": "Fig6",
+    "words": 156
+  },
+  {
+    "caption": "ED_Fig4",
+    "words": 195
+  }
+]

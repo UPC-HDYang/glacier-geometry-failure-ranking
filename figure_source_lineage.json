@@ -1,0 +1,688 @@
+[
+  {
+    "file": "figure_sources/core/Fig4_spatial_provenance.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/Fig4_spatial_provenance.json",
+    "original_sha256": "cf0b460b71047956f6bdbe55124211c0e008e3361acf7639e9b49462d6481bcc",
+    "distributed_sha256": "f3b5ebab31e0aa27be934774759719396446de947cbba0d88c8912719bdb80d5",
+    "adaptation": "Relative IceBoost input directory renamed; numerical values unchanged."
+  },
+  {
+    "file": "figure_sources/core/captions_and_provenance.txt",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/captions_and_provenance.txt",
+    "original_sha256": "f40d4ea40e514bafd1bc65ba7cbe4641b84775f3ebc4ad9fba6a02d15890f7ea",
+    "distributed_sha256": "f40d4ea40e514bafd1bc65ba7cbe4641b84775f3ebc4ad9fba6a02d15890f7ea",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/events_2026_candidates.csv",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/events_2026_candidates.csv",
+    "original_sha256": "a518c3e6e98c83cd4abf29e8a3e5ea99a261a5644121279dbcb7ba981b326410",
+    "distributed_sha256": "a518c3e6e98c83cd4abf29e8a3e5ea99a261a5644121279dbcb7ba981b326410",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/events_2026_mapped.csv",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/events_2026_mapped.csv",
+    "original_sha256": "f86fabdbbff9fa0a7422ef05f9597057d2acf244566e05120d79a214228eec5c",
+    "distributed_sha256": "f86fabdbbff9fa0a7422ef05f9597057d2acf244566e05120d79a214228eec5c",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/events_2026_raw_candidates_detail.csv",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/events_2026_raw_candidates_detail.csv",
+    "original_sha256": "4152c9c5da9b303ee4b8d2be39428e80cbc34a7917289f2b42a1230dd882b516",
+    "distributed_sha256": "4152c9c5da9b303ee4b8d2be39428e80cbc34a7917289f2b42a1230dd882b516",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02818.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02818.tif",
+    "original_sha256": "47f15b617d4fa6b6a7b462c12a0ea835e719f57c087056e0a34eac1eb6367feb",
+    "distributed_sha256": "47f15b617d4fa6b6a7b462c12a0ea835e719f57c087056e0a34eac1eb6367feb",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02819.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02819.tif",
+    "original_sha256": "d8cbc4bd7ffdb6968ccd3f0d2e0924e94922b4513d65f9953c864887fa4ed237",
+    "distributed_sha256": "d8cbc4bd7ffdb6968ccd3f0d2e0924e94922b4513d65f9953c864887fa4ed237",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02821.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02821.tif",
+    "original_sha256": "9d4255c1e0c4fdd567a0de476a399416a29adb479cf6323ee08b2602f82fae71",
+    "distributed_sha256": "9d4255c1e0c4fdd567a0de476a399416a29adb479cf6323ee08b2602f82fae71",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02822.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02822.tif",
+    "original_sha256": "278a96fb45560c70db94a4a346709924cb620f471c7f5b04f4fb4c57cd7044f6",
+    "distributed_sha256": "278a96fb45560c70db94a4a346709924cb620f471c7f5b04f4fb4c57cd7044f6",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02823.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02823.tif",
+    "original_sha256": "93431abc38ecfea9a322041f180adc2ea14e9a6e1da186825d7d1e5bea6b03ba",
+    "distributed_sha256": "93431abc38ecfea9a322041f180adc2ea14e9a6e1da186825d7d1e5bea6b03ba",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02824.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02824.tif",
+    "original_sha256": "97d38ec5d634ed3fe2f2b688289b1529193b8023b707994bb1927be1ad986f7b",
+    "distributed_sha256": "97d38ec5d634ed3fe2f2b688289b1529193b8023b707994bb1927be1ad986f7b",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02825.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02825.tif",
+    "original_sha256": "5281f7abff75888be02d0b0dc89f1ec665c304d2ece20f7753751d842c1753e2",
+    "distributed_sha256": "5281f7abff75888be02d0b0dc89f1ec665c304d2ece20f7753751d842c1753e2",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02826.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02826.tif",
+    "original_sha256": "ce165bc477ef170ca79470ce8f5de5e6ec629f697f19fb40f60ec3024b43cfd9",
+    "distributed_sha256": "ce165bc477ef170ca79470ce8f5de5e6ec629f697f19fb40f60ec3024b43cfd9",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02827.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02827.tif",
+    "original_sha256": "a9195942367c9d42e9ac25afef95607043fbb02e7aa879c4e3d7f8ef8fdb2dc6",
+    "distributed_sha256": "a9195942367c9d42e9ac25afef95607043fbb02e7aa879c4e3d7f8ef8fdb2dc6",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02830.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02830.tif",
+    "original_sha256": "52637aee2c4f166a2808a67bb65cfbf25f397734ffee586388d9a7ea07e493fd",
+    "distributed_sha256": "52637aee2c4f166a2808a67bb65cfbf25f397734ffee586388d9a7ea07e493fd",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02917.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02917.tif",
+    "original_sha256": "29390bbcb1bbfbe924116011eaf57c955e82ec2fee2898e80561f6f13bc01132",
+    "distributed_sha256": "29390bbcb1bbfbe924116011eaf57c955e82ec2fee2898e80561f6f13bc01132",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-11-02918.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-11-02918.tif",
+    "original_sha256": "73b1c35f70521f2b85c19c03a5077c2033fefdde07462d5ab7b7f732b68f33fe",
+    "distributed_sha256": "73b1c35f70521f2b85c19c03a5077c2033fefdde07462d5ab7b7f732b68f33fe",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18521.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-13-18521.tif",
+    "original_sha256": "8e871f7d5a7ffd1fb2131823051accbf38f8718809eb18c5632c3f5826d5d4f2",
+    "distributed_sha256": "8e871f7d5a7ffd1fb2131823051accbf38f8718809eb18c5632c3f5826d5d4f2",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18523.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-13-18523.tif",
+    "original_sha256": "43d37fca7f8eeb95316b6f93aef9d64a23127f67c5cc90501a258b3bd2e007ba",
+    "distributed_sha256": "43d37fca7f8eeb95316b6f93aef9d64a23127f67c5cc90501a258b3bd2e007ba",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18548.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-13-18548.tif",
+    "original_sha256": "e94a40c4b8faed31d7c29094bc2d156abd054eb05b4904fef104a994e6d806df",
+    "distributed_sha256": "e94a40c4b8faed31d7c29094bc2d156abd054eb05b4904fef104a994e6d806df",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18580.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-13-18580.tif",
+    "original_sha256": "787463adabe5109b30f3dd8527ea1f89ec7f49b2a8ad6e1d969aa56eeb8188fa",
+    "distributed_sha256": "787463adabe5109b30f3dd8527ea1f89ec7f49b2a8ad6e1d969aa56eeb8188fa",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18582.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-13-18582.tif",
+    "original_sha256": "2f55bc590d3cd7afa75e9012bc33f3a963887470ab8d4f1c87526fdcbc03f458",
+    "distributed_sha256": "2f55bc590d3cd7afa75e9012bc33f3a963887470ab8d4f1c87526fdcbc03f458",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18584.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-13-18584.tif",
+    "original_sha256": "bc5b6a37bf0b38c67f8deb5121055829caabc8104dd1aa194999fa59623c64a8",
+    "distributed_sha256": "bc5b6a37bf0b38c67f8deb5121055829caabc8104dd1aa194999fa59623c64a8",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18588.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-13-18588.tif",
+    "original_sha256": "13178ed7b347367f18464540a7a7859c0ded78756d6999c6097a9111c394b2d3",
+    "distributed_sha256": "13178ed7b347367f18464540a7a7859c0ded78756d6999c6097a9111c394b2d3",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18589.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-13-18589.tif",
+    "original_sha256": "49b5a9fd974b7cd0b4692c9af52c6f6526a6f2c89c0c3336b0ec945065fb481f",
+    "distributed_sha256": "49b5a9fd974b7cd0b4692c9af52c6f6526a6f2c89c0c3336b0ec945065fb481f",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18590.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-13-18590.tif",
+    "original_sha256": "08b4700f4d6658644c500ec9c6de6a30444f73787e090fa89f0af6f0aa741bef",
+    "distributed_sha256": "08b4700f4d6658644c500ec9c6de6a30444f73787e090fa89f0af6f0aa741bef",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-13-18591.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-13-18591.tif",
+    "original_sha256": "c27e21eed7644ce485892382a26d7df3e11c550d8b09f83a0e8ef68685c0d069",
+    "distributed_sha256": "c27e21eed7644ce485892382a26d7df3e11c550d8b09f83a0e8ef68685c0d069",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-15-05730.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-15-05730.tif",
+    "original_sha256": "7928921d160b58c58867dd70af8c6e988017be0b0bd6ec3aafc7e84a3380e304",
+    "distributed_sha256": "7928921d160b58c58867dd70af8c6e988017be0b0bd6ec3aafc7e84a3380e304",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-15-05731.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-15-05731.tif",
+    "original_sha256": "20a4dc938210d4d8f4c489be3a991c5f27563461ddfed175721c4e10b3fbcfd1",
+    "distributed_sha256": "20a4dc938210d4d8f4c489be3a991c5f27563461ddfed175721c4e10b3fbcfd1",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-15-05732.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-15-05732.tif",
+    "original_sha256": "a3eb74a01903f22764f01afdb719112d7860b3a8f818a5a9dd627a724fc9e9a8",
+    "distributed_sha256": "a3eb74a01903f22764f01afdb719112d7860b3a8f818a5a9dd627a724fc9e9a8",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-15-05733.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-15-05733.tif",
+    "original_sha256": "52fee6862a68296e602783bf91ea54ee8f945388389d2ec8f80ecaeeeb7537e3",
+    "distributed_sha256": "52fee6862a68296e602783bf91ea54ee8f945388389d2ec8f80ecaeeeb7537e3",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-15-05739.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-15-05739.tif",
+    "original_sha256": "b0a5f261a34b2aadc920ac3b10c2d8f2d001183464fc4dcac33031da1b2d99f7",
+    "distributed_sha256": "b0a5f261a34b2aadc920ac3b10c2d8f2d001183464fc4dcac33031da1b2d99f7",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01655.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01655.tif",
+    "original_sha256": "494be63a3795c142ca4fff3baecf8d04180c579d240aecc7455947e2d7298f11",
+    "distributed_sha256": "494be63a3795c142ca4fff3baecf8d04180c579d240aecc7455947e2d7298f11",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01683.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01683.tif",
+    "original_sha256": "d05cd10f412855d55011a33f4d54de74fac5b3cd66896a17dfe5f1d9847ba138",
+    "distributed_sha256": "d05cd10f412855d55011a33f4d54de74fac5b3cd66896a17dfe5f1d9847ba138",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01684.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01684.tif",
+    "original_sha256": "ea7a4c0e81f1d4bd50c0267ce37ac08ac1c203c915f2cdc8842e5455b337aa8c",
+    "distributed_sha256": "ea7a4c0e81f1d4bd50c0267ce37ac08ac1c203c915f2cdc8842e5455b337aa8c",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01685.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01685.tif",
+    "original_sha256": "9a8ff016cb110ccd505c3bb2e86aea613c27777575e8427f02ea265d6196393e",
+    "distributed_sha256": "9a8ff016cb110ccd505c3bb2e86aea613c27777575e8427f02ea265d6196393e",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01686.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01686.tif",
+    "original_sha256": "cd37787e4b739dc777381a215f8ed03ec0165fd0b348bef4c2bcddcb3496b4fb",
+    "distributed_sha256": "cd37787e4b739dc777381a215f8ed03ec0165fd0b348bef4c2bcddcb3496b4fb",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01689.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01689.tif",
+    "original_sha256": "8afe30a4fe1eec65f31f6397154bdbd9792b75b514643835250eeff114824604",
+    "distributed_sha256": "8afe30a4fe1eec65f31f6397154bdbd9792b75b514643835250eeff114824604",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01690.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01690.tif",
+    "original_sha256": "2d6033fc2dfda6952d023b751abb0f610545c0a98390b52d787762a6cb2b625d",
+    "distributed_sha256": "2d6033fc2dfda6952d023b751abb0f610545c0a98390b52d787762a6cb2b625d",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01691.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01691.tif",
+    "original_sha256": "e1c0a04daf4aa644207c1ca305cddd6bcc3079cd3276bd079cfa68387775d26c",
+    "distributed_sha256": "e1c0a04daf4aa644207c1ca305cddd6bcc3079cd3276bd079cfa68387775d26c",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01692.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01692.tif",
+    "original_sha256": "3efff13d53267cb7589803c01bcc24fec362c906aae1d5a8aea3bdcfd4581cd7",
+    "distributed_sha256": "3efff13d53267cb7589803c01bcc24fec362c906aae1d5a8aea3bdcfd4581cd7",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01693.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01693.tif",
+    "original_sha256": "6344dbbbfe18ac99e9be98bae4752fc88bc6c7ce6affbf923482a85b6896959d",
+    "distributed_sha256": "6344dbbbfe18ac99e9be98bae4752fc88bc6c7ce6affbf923482a85b6896959d",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01694.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01694.tif",
+    "original_sha256": "fbb6f975b8cbc382f115d1fd960aaf86e0c1be572f55b2c8aa927f68235420dc",
+    "distributed_sha256": "fbb6f975b8cbc382f115d1fd960aaf86e0c1be572f55b2c8aa927f68235420dc",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01695.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01695.tif",
+    "original_sha256": "1107906c8193562b4080e8a4cde0e483b01bbe3eaa30a64cb9bb12667611467a",
+    "distributed_sha256": "1107906c8193562b4080e8a4cde0e483b01bbe3eaa30a64cb9bb12667611467a",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01696.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01696.tif",
+    "original_sha256": "081b0dfa7905ea216b3cd5dd1ed62d312ace0d3f82ba9b549d70c97e23fcce3f",
+    "distributed_sha256": "081b0dfa7905ea216b3cd5dd1ed62d312ace0d3f82ba9b549d70c97e23fcce3f",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01697.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01697.tif",
+    "original_sha256": "f908f22b630757af2fb7da7a2bd3d1272acbd1e2e9a7076677d4c1fb03f9a819",
+    "distributed_sha256": "f908f22b630757af2fb7da7a2bd3d1272acbd1e2e9a7076677d4c1fb03f9a819",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01698.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01698.tif",
+    "original_sha256": "73108f046520de9c17e16fec54ed00cb0351eb81f0e99ef2448ae62d4f794789",
+    "distributed_sha256": "73108f046520de9c17e16fec54ed00cb0351eb81f0e99ef2448ae62d4f794789",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01699.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01699.tif",
+    "original_sha256": "172241ec3208aef1c0dbb2eceb9436d9a6a629acb5113a354c921cc76e983fca",
+    "distributed_sha256": "172241ec3208aef1c0dbb2eceb9436d9a6a629acb5113a354c921cc76e983fca",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01700.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01700.tif",
+    "original_sha256": "0fe85511f907b6a276b7598d34a84cf2d9e502106adaa675d85130e8b54783b1",
+    "distributed_sha256": "0fe85511f907b6a276b7598d34a84cf2d9e502106adaa675d85130e8b54783b1",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/iceboost_grids/RGI2000-v7.0-G-16-01701.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/iceboost_cache/RGI2000-v7.0-G-16-01701.tif",
+    "original_sha256": "c74634da3c7bdc219fc22b621ca3f2ddd220848850fa4c2163093b0984af2224",
+    "distributed_sha256": "c74634da3c7bdc219fc22b621ca3f2ddd220848850fa4c2163093b0984af2224",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/main.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/main.json",
+    "original_sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8",
+    "distributed_sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/ne_110m_land.geojson",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/ne_110m_land.geojson",
+    "original_sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9",
+    "distributed_sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/prior_spatial_provenance.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/prior_spatial_provenance.json",
+    "original_sha256": "720aa85dfb4dd13ab8016a40644a16ffdee8fc7b4fd7139e327f8e907cdabc0a",
+    "distributed_sha256": "587f65e34b4e6b86286e1335c651a1a20904e3ce4154f8d601a3d4fe9e31b8b1",
+    "adaptation": "Relative IceBoost input directory renamed; numerical values unchanged."
+  },
+  {
+    "file": "figure_sources/core/data/prospective_2026.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/prospective_2026.json",
+    "original_sha256": "328dc0397b407d756f8f25eb42f3b5dee974a31f6a7086db759026f72f06606f",
+    "distributed_sha256": "328dc0397b407d756f8f25eb42f3b5dee974a31f6a7086db759026f72f06606f",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A11_MuztaghAta2.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A11_MuztaghAta2.tif",
+    "original_sha256": "b6cffe4db242f2e15b006668660899dd7a6eea94fe3272ea0c42d863f7f5cba8",
+    "distributed_sha256": "b6cffe4db242f2e15b006668660899dd7a6eea94fe3272ea0c42d863f7f5cba8",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A11_MuztaghAta2_item.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A11_MuztaghAta2_item.json",
+    "original_sha256": "4472f37b59bea5e5e18a3d03167a1ba5fbc95077e7377dac2eb7663ceab52666",
+    "distributed_sha256": "4472f37b59bea5e5e18a3d03167a1ba5fbc95077e7377dac2eb7663ceab52666",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A11_MuztaghAta2_metadata.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A11_MuztaghAta2_metadata.json",
+    "original_sha256": "ce8b78a219745f89351c38b1c73a4223707ad9fc27a74e0dbd2977bb14345434",
+    "distributed_sha256": "ce8b78a219745f89351c38b1c73a4223707ad9fc27a74e0dbd2977bb14345434",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A1_LangtangLirung.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A1_LangtangLirung.tif",
+    "original_sha256": "d13d7d506f25369d66778e9eb5d17fff2d50a696a75bb23769de6b4cf7bbd4e2",
+    "distributed_sha256": "d13d7d506f25369d66778e9eb5d17fff2d50a696a75bb23769de6b4cf7bbd4e2",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A1_LangtangLirung_item.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A1_LangtangLirung_item.json",
+    "original_sha256": "5b245f7daa07772aea9d22273e42fc872f755c62f89796d0572dfe36f88b664c",
+    "distributed_sha256": "5b245f7daa07772aea9d22273e42fc872f755c62f89796d0572dfe36f88b664c",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A1_LangtangLirung_metadata.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A1_LangtangLirung_metadata.json",
+    "original_sha256": "9e66892a6a0029d901145ddabb28c7712d2e67b352235d0e576a499c9a2ed81e",
+    "distributed_sha256": "9e66892a6a0029d901145ddabb28c7712d2e67b352235d0e576a499c9a2ed81e",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A3_Suldenferner.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A3_Suldenferner.tif",
+    "original_sha256": "dbf9a59d1b2e5d0d0b408658bb0ef06b99bb2f436cf0095e5a5caaef9b5590b6",
+    "distributed_sha256": "dbf9a59d1b2e5d0d0b408658bb0ef06b99bb2f436cf0095e5a5caaef9b5590b6",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A3_Suldenferner_item.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A3_Suldenferner_item.json",
+    "original_sha256": "1cd6a9e1a4936f3250c9bc73bf0718359fa2b944e028980c36bbf25197ab891a",
+    "distributed_sha256": "1cd6a9e1a4936f3250c9bc73bf0718359fa2b944e028980c36bbf25197ab891a",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A3_Suldenferner_metadata.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A3_Suldenferner_metadata.json",
+    "original_sha256": "99ebc46d2980e4ef9bdd72616161e4d1a7ce8b969a9a33011d4de9e0b90d7c52",
+    "distributed_sha256": "99ebc46d2980e4ef9bdd72616161e4d1a7ce8b969a9a33011d4de9e0b90d7c52",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A9_Humantay.tif",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A9_Humantay.tif",
+    "original_sha256": "019a0175640797cf8c5e2bce065779303d263778e8bca04b1a170d907cd547e5",
+    "distributed_sha256": "019a0175640797cf8c5e2bce065779303d263778e8bca04b1a170d907cd547e5",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A9_Humantay_item.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A9_Humantay_item.json",
+    "original_sha256": "415b69420ffb5c2839985fa371b96f246e7c3efb3bfa0fb94e3410afb5037149",
+    "distributed_sha256": "415b69420ffb5c2839985fa371b96f246e7c3efb3bfa0fb94e3410afb5037149",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/A9_Humantay_metadata.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/A9_Humantay_metadata.json",
+    "original_sha256": "654cdd59389ec1a0989377e88a0ba08ac28f6ab48d1b83b6c40ed968eecc5f0e",
+    "distributed_sha256": "654cdd59389ec1a0989377e88a0ba08ac28f6ab48d1b83b6c40ed968eecc5f0e",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/satellite/metadata.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/satellite/metadata.json",
+    "original_sha256": "102d593179bf60e51101c273b2052ab10c9867ebb8d0911ce6a435f6b968200c",
+    "distributed_sha256": "102d593179bf60e51101c273b2052ab10c9867ebb8d0911ce6a435f6b968200c",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/summary_v2.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/summary_v2.json",
+    "original_sha256": "6fba4d7fbd900e8ef7bf8608b96d39cc6a3532d68fe058807734f1fa0a282970",
+    "distributed_sha256": "6fba4d7fbd900e8ef7bf8608b96d39cc6a3532d68fe058807734f1fa0a282970",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/data/units_v2.csv.gz",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/data/units_v2.csv.gz",
+    "original_sha256": "b9981d0717f88fc05b08e81599fd6e4c6dbbb2272c3f91f999f0e390c277dab8",
+    "distributed_sha256": "b9981d0717f88fc05b08e81599fd6e4c6dbbb2272c3f91f999f0e390c277dab8",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/satellite_sources.txt",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/satellite_sources.txt",
+    "original_sha256": "4e8cf0291875e2da873072a50f0956cfced0d3289e738a4a3c315148d7ea5720",
+    "distributed_sha256": "4e8cf0291875e2da873072a50f0956cfced0d3289e738a4a3c315148d7ea5720",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/scripts/build_Fig1.py",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/scripts/build_Fig1.py",
+    "original_sha256": "2095af77ff19264089dd402e0d4001ab8e8e233da32c4170e1ba6f7bc91210b6",
+    "distributed_sha256": "2095af77ff19264089dd402e0d4001ab8e8e233da32c4170e1ba6f7bc91210b6",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/core/scripts/build_Fig4.py",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/scripts/build_Fig4.py",
+    "original_sha256": "428b1d1cac571c6979557c5bcf618321251ce226451995e1501df923506f8208",
+    "distributed_sha256": "bcf1ff59244bee27e43e8b5787cb59354b45c4477e74c3c819b8594b515d5f28",
+    "adaptation": "Output destinations/asset names made portable; no fitting or scientific calculations changed."
+  },
+  {
+    "file": "figure_sources/core/scripts/redraw_common.py",
+    "original_file": "work/masoud-revision-2026-11-02/figures_core/scripts/redraw_common.py",
+    "original_sha256": "faf9e4e8556250ba8f964105c4d3bce2ff1759cf3173907954cb8faf2268a185",
+    "distributed_sha256": "89730b7e59b9c44e504307d5c00ee6036182f39648d47fec4b62dbc47f233be9",
+    "adaptation": "Output destinations/asset names made portable; no fitting or scientific calculations changed."
+  },
+  {
+    "file": "figure_sources/retained/data/main.json",
+    "original_file": "work/submission-revision/figures/data/main.json",
+    "original_sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8",
+    "distributed_sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/retained/data/null_diagnostics.json",
+    "original_file": "work/submission-revision/figures/data/null_diagnostics.json",
+    "original_sha256": "62ba12e94d617272681bd9c17a2ca52ba7ee0632c175efe8e7ea8596aa91efae",
+    "distributed_sha256": "62ba12e94d617272681bd9c17a2ca52ba7ee0632c175efe8e7ea8596aa91efae",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/retained/data/sensitivity.json",
+    "original_file": "work/submission-revision/figures/data/sensitivity.json",
+    "original_sha256": "0926f0ed4d72e853eb511a9f28d6f7746894267a07ef975925acfd66466e72bc",
+    "distributed_sha256": "0926f0ed4d72e853eb511a9f28d6f7746894267a07ef975925acfd66466e72bc",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/retained/data/supp_v24.json",
+    "original_file": "work/submission-revision/figures/data/supp_v24.json",
+    "original_sha256": "e39c85a97137b4ff67685cc1439d1b13d60e85767b61c94986c13fd6bfb9679c",
+    "distributed_sha256": "e39c85a97137b4ff67685cc1439d1b13d60e85767b61c94986c13fd6bfb9679c",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/retained/data/test_events_v2.csv",
+    "original_file": "work/submission-revision/figures/data/test_events_v2.csv",
+    "original_sha256": "10925b31da6882e55f4566dbc8d70ee1104d37e594f2d8d92efc02e4d8d056d5",
+    "distributed_sha256": "10925b31da6882e55f4566dbc8d70ee1104d37e594f2d8d92efc02e4d8d056d5",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/retained/scripts/build_ed_v2.py",
+    "original_file": "work/submission-revision/figures/scripts/build_ed_v2.py",
+    "original_sha256": "37bd9d84216d89ed786193044067cd1b189142afe0e36e878793aa58b63d6ee9",
+    "distributed_sha256": "37bd9d84216d89ed786193044067cd1b189142afe0e36e878793aa58b63d6ee9",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/retained/scripts/figure_common.py",
+    "original_file": "work/submission-revision/figures/scripts/figure_common.py",
+    "original_sha256": "bebb7a3db650b4050717fd448300adb76d1ea18ee01484acb6f0a76e2b147c3e",
+    "distributed_sha256": "df70012822a97ae1f4bb5a0c28ef90ae2916fb42c3f63b38bef08c813bff35e3",
+    "adaptation": "Output destinations/asset names made portable; no fitting or scientific calculations changed."
+  },
+  {
+    "file": "figure_sources/retained/scripts/v2_common.py",
+    "original_file": "work/submission-revision/figures/scripts/v2_common.py",
+    "original_sha256": "16f0fd50ed1995dfb4f00fe44c7b76650bfb6613aec64bfa3c0652295f003a20",
+    "distributed_sha256": "9d791ff1eb2fe541a66a5d5f8da114cbb4b2b7fbd3f7dbd22da5d8049170d96d",
+    "adaptation": "Output destinations/asset names made portable; no fitting or scientific calculations changed."
+  },
+  {
+    "file": "figure_sources/statistics/captions_and_methods.txt",
+    "original_file": "work/masoud-revision-2026-11-02/figures/captions_and_methods.txt",
+    "original_sha256": "239ebd93acb86255b46f8fdc4793013269d8247b264858b8a601ef33ef2fefb9",
+    "distributed_sha256": "f840b99ddd6fefe0eac61a7ac74a5d99c615373253bfde85be85794921949345",
+    "adaptation": "Caption clarifies displayed percentile scale and nominal fraction."
+  },
+  {
+    "file": "figure_sources/statistics/data/bootstrap.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/bootstrap.json",
+    "original_sha256": "e349a61e30e16dfd32fa0aff88a16427ed0784db7b504285b10de85c4dcf10ce",
+    "distributed_sha256": "e349a61e30e16dfd32fa0aff88a16427ed0784db7b504285b10de85c4dcf10ce",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/data/frozen_evaluation.csv.gz",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/frozen_evaluation.csv.gz",
+    "original_sha256": "346d4465923d3d50527bf9001e53c1b80454870f6a07c7a22f6b15899040a4d8",
+    "distributed_sha256": "346d4465923d3d50527bf9001e53c1b80454870f6a07c7a22f6b15899040a4d8",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/data/geometry_evaluation.csv.gz",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/geometry_evaluation.csv.gz",
+    "original_sha256": "35e916c14e74c89531e6b16956def75c8d7f645dcba0be8ab5b8c549e9b53b39",
+    "distributed_sha256": "35e916c14e74c89531e6b16956def75c8d7f645dcba0be8ab5b8c549e9b53b39",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/data/geometry_event_percentiles.csv",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/geometry_event_percentiles.csv",
+    "original_sha256": "889493e5116e59f21830b8bcb75c19c42217703ccbfeaf36ee2a98e19811da38",
+    "distributed_sha256": "889493e5116e59f21830b8bcb75c19c42217703ccbfeaf36ee2a98e19811da38",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/data/groups.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/groups.json",
+    "original_sha256": "199e77d9c4361bfaefd8c4474ffdef2976a0b7f98d63d13bb0b1e8d43ccf02f3",
+    "distributed_sha256": "199e77d9c4361bfaefd8c4474ffdef2976a0b7f98d63d13bb0b1e8d43ccf02f3",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/data/loo.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/loo.json",
+    "original_sha256": "215deae89521f1aab5583ebdbb94109c621540d8184e62873a0b48a66f3b9945",
+    "distributed_sha256": "215deae89521f1aab5583ebdbb94109c621540d8184e62873a0b48a66f3b9945",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/data/main.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/main.json",
+    "original_sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8",
+    "distributed_sha256": "4d82a972b1fa1109891cf94ff2579de3cf7669e662bd7dfa04d793af67d368e8",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/data/noib.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/noib.json",
+    "original_sha256": "186ee4f847682d9320076919dc84a3168991f8c5a01c52215ab9a43a1a197fa8",
+    "distributed_sha256": "186ee4f847682d9320076919dc84a3168991f8c5a01c52215ab9a43a1a197fa8",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/data/spatial.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/spatial.json",
+    "original_sha256": "18f7647998ce6c95feaf109d055a6ebe5c835f5a0f7148a5cd7ef422ea7f839e",
+    "distributed_sha256": "18f7647998ce6c95feaf109d055a6ebe5c835f5a0f7148a5cd7ef422ea7f839e",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/data/supp_v24.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/supp_v24.json",
+    "original_sha256": "e39c85a97137b4ff67685cc1439d1b13d60e85767b61c94986c13fd6bfb9679c",
+    "distributed_sha256": "e39c85a97137b4ff67685cc1439d1b13d60e85767b61c94986c13fd6bfb9679c",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/data/test_events_v2.csv",
+    "original_file": "work/masoud-revision-2026-11-02/figures/data/test_events_v2.csv",
+    "original_sha256": "10925b31da6882e55f4566dbc8d70ee1104d37e594f2d8d92efc02e4d8d056d5",
+    "distributed_sha256": "10925b31da6882e55f4566dbc8d70ee1104d37e594f2d8d92efc02e4d8d056d5",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/descriptive_summary.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures/descriptive_summary.json",
+    "original_sha256": "85a10ade6a3dda7c7b40431e7f8dec5498165d9bc8fd25bcc1ca4bcf317bf7af",
+    "distributed_sha256": "85a10ade6a3dda7c7b40431e7f8dec5498165d9bc8fd25bcc1ca4bcf317bf7af",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/input_provenance.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures/input_provenance.json",
+    "original_sha256": "fab1915b68303909dc96e0d645a5ecd7d3e53e1166f33ffd3c06cd1c2526a297",
+    "distributed_sha256": "fab1915b68303909dc96e0d645a5ecd7d3e53e1166f33ffd3c06cd1c2526a297",
+    "adaptation": "Unchanged bytes."
+  },
+  {
+    "file": "figure_sources/statistics/scripts/build_revision_figures.py",
+    "original_file": "work/masoud-revision-2026-11-02/figures/scripts/build_revision_figures.py",
+    "original_sha256": "48df368b8afd7c8b1d1dc06591032f78c58b306ed8e9bc238c1d2916c3f421b0",
+    "distributed_sha256": "f4e529aef1371647dad12856968c21432402dd5e535a97d38e507c11c074ede3",
+    "adaptation": "Output destinations/asset names made portable; no fitting or scientific calculations changed."
+  },
+  {
+    "file": "figure_sources/statistics/scripts/prepare_figure_data.py",
+    "original_file": "work/masoud-revision-2026-11-02/figures/scripts/prepare_figure_data.py",
+    "original_sha256": "bd47812a56c88ebf4bc78ae49386267557115081b4d8c56410af040fa81f2eb9",
+    "distributed_sha256": "14ba081292733f62f84051a5012a5e0d690eb3e270dcabed754dfcbf6997e49f",
+    "adaptation": "Output destinations/asset names made portable; no fitting or scientific calculations changed."
+  },
+  {
+    "file": "figure_sources/statistics/verification.json",
+    "original_file": "work/masoud-revision-2026-11-02/figures/verification.json",
+    "original_sha256": "d1c9aa9dfbe94bf556d8e8d82a17c3fee1ccee18345c384751d02caed8ffb599",
+    "distributed_sha256": "d1c9aa9dfbe94bf556d8e8d82a17c3fee1ccee18345c384751d02caed8ffb599",
+    "adaptation": "Unchanged bytes."
+  }
+]
